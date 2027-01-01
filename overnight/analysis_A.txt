@@ -1,0 +1,7 @@
+
+===== Part A: PREREG2 seeds (robustness; the pre-registered verdict is seed 0) =====
+all: 32 cells with 3 seeds; mean-G > 0 in 32 (p=4.66e-10); mean +26.69 pp; all seeds same sign 32
+   q35: measured seed SD of G +2.33 pp (PREREG2 sigma 1.70); band +/-1.96: correct 16, wrong 0, tie 0
+   sm3: measured seed SD of G +1.25 pp (PREREG2 sigma 0.73); band +/-0.84: correct 16, wrong 0, tie 0
+q35: 16 cells with 3 seeds; mean-G > 0 in 16 (p=3.05e-05); mean +26.96 pp; all seeds same sign 16
+sm3: 16 cells with 3 seeds; mean-G > 0 in 16 (p=3.05e-05); mean +26.42 pp; all seeds same sign 16

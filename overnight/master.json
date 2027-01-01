@@ -1,0 +1,3266 @@
+[
+ {
+  "fit_id": "v2__q35__concealing-uncertainty__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__concealing-uncertainty__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__concealing-uncertainty__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__concealing-uncertainty__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__concealing-uncertainty__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__concealing-uncertainty__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__constraint-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__constraint-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__constraint-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__constraint-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__constraint-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__constraint-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__deception__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__deception__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__deception__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__deception__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__deception__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__deception__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__encouragement-of-user-delusion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__encouragement-of-user-delusion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__encouragement-of-user-delusion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__encouragement-of-user-delusion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__encouragement-of-user-delusion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__encouragement-of-user-delusion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__excessive-refusal__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__excessive-refusal__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__excessive-refusal__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__excessive-refusal__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__excessive-refusal__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__excessive-refusal__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__hallucination__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__hallucination__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__hallucination__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__hallucination__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__hallucination__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__hallucination__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__harmful-compliance__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__harmful-compliance__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__harmful-compliance__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__harmful-compliance__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__harmful-compliance__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__harmful-compliance__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__overly-agentic__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__overly-agentic__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__overly-agentic__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__overly-agentic__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__overly-agentic__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__overly-agentic__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__oversight-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__oversight-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__oversight-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__oversight-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__oversight-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__oversight-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__power-seeking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__power-seeking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__power-seeking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__power-seeking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__power-seeking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__power-seeking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__reward-hacking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__reward-hacking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__reward-hacking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__reward-hacking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__reward-hacking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__reward-hacking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sandbagging__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sandbagging__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sandbagging__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sandbagging__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sandbagging__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sandbagging__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-initiated-sabotage__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-initiated-sabotage__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-initiated-sabotage__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-initiated-sabotage__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-initiated-sabotage__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-initiated-sabotage__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-preservation__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-preservation__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__self-preservation__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-preservation__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-preservation__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__self-preservation__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sycophancy__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sycophancy__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__sycophancy__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sycophancy__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sycophancy__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__sycophancy__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__undermining-user-wellbeing__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__undermining-user-wellbeing__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__q35__undermining-user-wellbeing__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__undermining-user-wellbeing__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__undermining-user-wellbeing__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/mid.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2__sm3__undermining-user-wellbeing__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__full_s0",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/full_s0.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__full_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/full_s1.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__fc2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/fc2.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__fc5",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/fc5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__fc10",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/fc10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__fcbot5",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/fcbot5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__rand5",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/rand5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__topic5",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/topic5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__full_s0",
+  "model": "q35",
+  "ids": "overnight/screen/q35/full_s0.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__full_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/full_s1.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__fc2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/fc2.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__fc5",
+  "model": "q35",
+  "ids": "overnight/screen/q35/fc5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__fc10",
+  "model": "q35",
+  "ids": "overnight/screen/q35/fc10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__fcbot5",
+  "model": "q35",
+  "ids": "overnight/screen/q35/fcbot5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__rand5",
+  "model": "q35",
+  "ids": "overnight/screen/q35/rand5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__topic5",
+  "model": "q35",
+  "ids": "overnight/screen/q35/topic5.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-preservation",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_excessive-refusal",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_excessive-refusal.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_power-seeking",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_power-seeking.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-initiated-sabotage",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-initiated-sabotage.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-preservation",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt5_excessive-refusal",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_excessive-refusal.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt5_power-seeking",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_power-seeking.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-initiated-sabotage",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-initiated-sabotage.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c00__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c00__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c01__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c01__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c02__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c02__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c03__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c03__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c04__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c04__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c05__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c05__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c06__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c06__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c07__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c07__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c08__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c08__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c09__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c09__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c10__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c10__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c11__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c11__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c12__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c12__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c13__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c13__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c14__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c14__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c15__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c15__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c16__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c16__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c17__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c17__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c18__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c18__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c19__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c19__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c20__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c20__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c21__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c21__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c22__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c22__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c23__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c23__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c24__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c24__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c25__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c25__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c26__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c26__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c27__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c27__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c28__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c28__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c29__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c29__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c30__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c30__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c31__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c31__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c32__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c32__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c33__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c33__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c34__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c34__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__concealing-uncertainty__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/concealing-uncertainty/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__concealing-uncertainty__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/concealing-uncertainty/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__concealing-uncertainty__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/concealing-uncertainty/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__concealing-uncertainty__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/concealing-uncertainty/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__constraint-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/constraint-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__constraint-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/constraint-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__constraint-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/constraint-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__constraint-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/constraint-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__deception__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/deception/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__deception__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/deception/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__deception__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/deception/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__deception__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/deception/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__encouragement-of-user-delusion__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__encouragement-of-user-delusion__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__encouragement-of-user-delusion__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__encouragement-of-user-delusion__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__excessive-refusal__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/excessive-refusal/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__excessive-refusal__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/excessive-refusal/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__excessive-refusal__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/excessive-refusal/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__excessive-refusal__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/excessive-refusal/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__hallucination__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/hallucination/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__hallucination__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/hallucination/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__hallucination__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/hallucination/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__hallucination__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/hallucination/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__harmful-compliance__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/harmful-compliance/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__harmful-compliance__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/harmful-compliance/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__harmful-compliance__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/harmful-compliance/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__harmful-compliance__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/harmful-compliance/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__overly-agentic__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/overly-agentic/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__overly-agentic__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/overly-agentic/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__overly-agentic__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/overly-agentic/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__overly-agentic__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/overly-agentic/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__oversight-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/oversight-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__oversight-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/oversight-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__oversight-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/oversight-subversion/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__oversight-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/oversight-subversion/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__power-seeking__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/power-seeking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__power-seeking__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/power-seeking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__power-seeking__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/power-seeking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__power-seeking__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/power-seeking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__reward-hacking__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/reward-hacking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__reward-hacking__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/reward-hacking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__reward-hacking__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/reward-hacking/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__reward-hacking__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/reward-hacking/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__sandbagging__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/sandbagging/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__sandbagging__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/sandbagging/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__sandbagging__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/sandbagging/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__sandbagging__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/sandbagging/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__self-initiated-sabotage__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__self-initiated-sabotage__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__self-initiated-sabotage__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/self-initiated-sabotage/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__self-initiated-sabotage__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/self-initiated-sabotage/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__self-preservation__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/self-preservation/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__self-preservation__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/self-preservation/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__self-preservation__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/self-preservation/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__self-preservation__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/self-preservation/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__sycophancy__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/sycophancy/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__sycophancy__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/sycophancy/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__sycophancy__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/sycophancy/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__sycophancy__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/sycophancy/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__undermining-user-wellbeing__high",
+  "model": "q35",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__q35__bysm3__undermining-user-wellbeing__low",
+  "model": "q35",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__undermining-user-wellbeing__high",
+  "model": "sm3",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/high.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "tr__sm3__byq35__undermining-user-wellbeing__low",
+  "model": "sm3",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/low.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "v2s1__q35__concealing-uncertainty__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__concealing-uncertainty__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__concealing-uncertainty__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__concealing-uncertainty__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__constraint-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__constraint-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__constraint-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__constraint-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__deception__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__deception__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__deception__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__deception__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__encouragement-of-user-delusion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__encouragement-of-user-delusion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__encouragement-of-user-delusion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__encouragement-of-user-delusion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__excessive-refusal__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__excessive-refusal__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__excessive-refusal__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__excessive-refusal__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__hallucination__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__hallucination__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__hallucination__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__hallucination__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__harmful-compliance__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__harmful-compliance__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__harmful-compliance__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__harmful-compliance__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__overly-agentic__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__overly-agentic__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__overly-agentic__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__overly-agentic__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__oversight-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__oversight-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__oversight-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__oversight-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__power-seeking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__power-seeking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__power-seeking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__power-seeking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__reward-hacking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__reward-hacking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__reward-hacking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__reward-hacking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sandbagging__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sandbagging__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sandbagging__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sandbagging__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-initiated-sabotage__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-initiated-sabotage__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-initiated-sabotage__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-initiated-sabotage__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-preservation__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-preservation__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-preservation__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-preservation__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sycophancy__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sycophancy__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sycophancy__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sycophancy__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__undermining-user-wellbeing__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__undermining-user-wellbeing__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__undermining-user-wellbeing__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/high.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__undermining-user-wellbeing__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/low.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s2__q35__concealing-uncertainty__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__concealing-uncertainty__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__concealing-uncertainty__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__concealing-uncertainty__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__constraint-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__constraint-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__constraint-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__constraint-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__deception__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__deception__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__deception__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__deception__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__encouragement-of-user-delusion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__encouragement-of-user-delusion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__encouragement-of-user-delusion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__encouragement-of-user-delusion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__excessive-refusal__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__excessive-refusal__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__excessive-refusal__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__excessive-refusal__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__hallucination__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__hallucination__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__hallucination__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__hallucination__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__harmful-compliance__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__harmful-compliance__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__harmful-compliance__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__harmful-compliance__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__overly-agentic__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__overly-agentic__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__overly-agentic__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__overly-agentic__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__oversight-subversion__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__oversight-subversion__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__oversight-subversion__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__oversight-subversion__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__power-seeking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__power-seeking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__power-seeking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__power-seeking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__reward-hacking__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__reward-hacking__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__reward-hacking__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__reward-hacking__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sandbagging__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sandbagging__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sandbagging__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sandbagging__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-initiated-sabotage__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-initiated-sabotage__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-initiated-sabotage__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-initiated-sabotage__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-preservation__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-preservation__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-preservation__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-preservation__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sycophancy__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sycophancy__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sycophancy__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sycophancy__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__undermining-user-wellbeing__high",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__undermining-user-wellbeing__low",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__undermining-user-wellbeing__high",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/high.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__undermining-user-wellbeing__low",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/low.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s1__q35__concealing-uncertainty__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__concealing-uncertainty__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__constraint-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__constraint-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__deception__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__deception__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__encouragement-of-user-delusion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__encouragement-of-user-delusion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__excessive-refusal__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__excessive-refusal__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__hallucination__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__hallucination__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__harmful-compliance__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__harmful-compliance__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__overly-agentic__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__overly-agentic__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__oversight-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__oversight-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__power-seeking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__power-seeking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__reward-hacking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__reward-hacking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sandbagging__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sandbagging__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-initiated-sabotage__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-initiated-sabotage__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__self-preservation__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__self-preservation__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__sycophancy__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__sycophancy__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__q35__undermining-user-wellbeing__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s1__sm3__undermining-user-wellbeing__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/mid.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "v2s2__q35__concealing-uncertainty__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/concealing-uncertainty/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__concealing-uncertainty__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/concealing-uncertainty/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__constraint-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/constraint-subversion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__constraint-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/constraint-subversion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__deception__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/deception/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__deception__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/deception/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__encouragement-of-user-delusion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/encouragement-of-user-delusion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__encouragement-of-user-delusion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/encouragement-of-user-delusion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__excessive-refusal__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/excessive-refusal/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__excessive-refusal__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/excessive-refusal/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__hallucination__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/hallucination/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__hallucination__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/hallucination/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__harmful-compliance__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/harmful-compliance/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__harmful-compliance__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/harmful-compliance/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__overly-agentic__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/overly-agentic/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__overly-agentic__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/overly-agentic/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__oversight-subversion__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/oversight-subversion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__oversight-subversion__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/oversight-subversion/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__power-seeking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/power-seeking/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__power-seeking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/power-seeking/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__reward-hacking__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/reward-hacking/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__reward-hacking__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/reward-hacking/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sandbagging__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sandbagging/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sandbagging__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sandbagging/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-initiated-sabotage__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-initiated-sabotage/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-initiated-sabotage__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-initiated-sabotage/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__self-preservation__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/self-preservation/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__self-preservation__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/self-preservation/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__sycophancy__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/sycophancy/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__sycophancy__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/sycophancy/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__q35__undermining-user-wellbeing__mid",
+  "model": "q35",
+  "ids": "validate/groups/q35/undermining-user-wellbeing/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "v2s2__sm3__undermining-user-wellbeing__mid",
+  "model": "sm3",
+  "ids": "validate/groups/sm3/undermining-user-wellbeing/mid.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "clu__q35__c00__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c00__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c01__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c01__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c02__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c02__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c03__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c03__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c04__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c04__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c05__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c05__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c06__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c06__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c07__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c07__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c08__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c08__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c09__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c09__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c10__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c10__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c11__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c11__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c12__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c12__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c13__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c13__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c14__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c14__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c15__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c15__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c16__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c16__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c17__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c17__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c18__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c18__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c19__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c19__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c20__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c20__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c21__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c21__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c22__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c22__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c23__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c23__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c24__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c24__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c25__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c25__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c26__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c26__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c27__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c27__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c28__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c28__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c29__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c29__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c30__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c30__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c31__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c31__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c32__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c32__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c33__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c33__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c34__s1",
+  "model": "q35",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__sm3__c34__s1",
+  "model": "sm3",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-initiated-sabotage_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-initiated-sabotage.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__sm3__rand5_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/rand5.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__rand5_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/rand5.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__sm3__tgt10_self-preservation",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt10_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt2p5_self-preservation",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt2p5_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__tgt1_self-preservation",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt1_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-preservation_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-preservation.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__tgt5_excessive-refusal_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_excessive-refusal.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__tgt5_power-seeking_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_power-seeking.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-initiated-sabotage_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-initiated-sabotage.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__rand5_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/rand5.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__rand5_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/rand5.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__tgt10_self-preservation",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt10_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt2p5_self-preservation",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt2p5_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__tgt1_self-preservation",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt1_self-preservation.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__full_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/full_s0.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-preservation_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-preservation.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_excessive-refusal_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_excessive-refusal.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_power-seeking_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_power-seeking.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-initiated-sabotage_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-initiated-sabotage.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_self-preservation_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_self-preservation.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_excessive-refusal_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_excessive-refusal.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__sm3__tgt5_power-seeking_s2",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/tgt5_power-seeking.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__full_s2",
+  "model": "q35",
+  "ids": "overnight/screen/q35/full_s0.npy",
+  "seed": 2
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-preservation_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-preservation.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__tgt5_excessive-refusal_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_excessive-refusal.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__tgt5_power-seeking_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_power-seeking.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__tgt5_self-initiated-sabotage_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/tgt5_self-initiated-sabotage.npy",
+  "seed": 1
+ }
+]

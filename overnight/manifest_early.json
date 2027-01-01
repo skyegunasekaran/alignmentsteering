@@ -1,0 +1,446 @@
+[
+ {
+  "fit_id": "scr__sm3__full_s0",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/full_s0.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__sm3__full_s1",
+  "model": "sm3",
+  "ids": "overnight/screen/sm3/full_s1.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "scr__q35__full_s0",
+  "model": "q35",
+  "ids": "overnight/screen/q35/full_s0.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "scr__q35__full_s1",
+  "model": "q35",
+  "ids": "overnight/screen/q35/full_s1.npy",
+  "seed": 1
+ },
+ {
+  "fit_id": "clu__q35__c00__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c00__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c00.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c01__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c01__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c01.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c02__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c02__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c02.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c03__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c03__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c03.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c04__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c04__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c04.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c05__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c05__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c05.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c06__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c06__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c06.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c07__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c07__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c07.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c08__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c08__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c08.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c09__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c09__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c09.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c10__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c10__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c10.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c11__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c11__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c11.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c12__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c12__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c12.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c13__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c13__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c13.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c14__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c14__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c14.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c15__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c15__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c15.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c16__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c16__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c16.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c17__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c17__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c17.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c18__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c18__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c18.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c19__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c19__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c19.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c20__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c20__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c20.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c21__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c21__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c21.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c22__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c22__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c22.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c23__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c23__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c23.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c24__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c24__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c24.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c25__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c25__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c25.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c26__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c26__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c26.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c27__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c27__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c27.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c28__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c28__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c28.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c29__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c29__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c29.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c30__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c30__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c30.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c31__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c31__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c31.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c32__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c32__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c32.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c33__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c33__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c33.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__q35__c34__s0",
+  "model": "q35",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "clu__sm3__c34__s0",
+  "model": "sm3",
+  "ids": "overnight/clusters/c34.npy",
+  "seed": 0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "model": "sm3",
+ "state": "stage2/sm3_v1_s0.state.pt",
+ "posts": 300,
+ "tokens": 765408,
+ "rank": 64,
+ "tok_per_s_bf16": 11988.029841437467,
+ "tok_per_s_fp32": 5627.016696873229,
+ "tok_per_s_bf16_again": 12128.158076569172,
+ "spearman_min": 0.9998964432938144,
+ "spearman_median": 0.9999324436938188,
+ "rel_max": 0.004927581949654982,
+ "rel_median_per_post": 0.0055727299747064425,
+ "bf16_repeat_rel_max": 0.00497564023706805
+}

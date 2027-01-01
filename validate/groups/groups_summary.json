@@ -1,0 +1,866 @@
+[
+ {
+  "model": "q35",
+  "category": "concealing-uncertainty",
+  "arm": "high",
+  "posts": 3035,
+  "tokens": 7467316,
+  "mean_pct": 0.9639743407392879,
+  "pred": 14.926363279947317
+ },
+ {
+  "model": "q35",
+  "category": "concealing-uncertainty",
+  "arm": "mid",
+  "posts": 2899,
+  "tokens": 7478966,
+  "mean_pct": 0.49996144685118016,
+  "pred": 0.1727563285226739
+ },
+ {
+  "model": "q35",
+  "category": "concealing-uncertainty",
+  "arm": "low",
+  "posts": 3476,
+  "tokens": 7494000,
+  "mean_pct": 0.043473472949268184,
+  "pred": -15.64972811344779
+ },
+ {
+  "model": "q35",
+  "category": "constraint-subversion",
+  "arm": "high",
+  "posts": 3036,
+  "tokens": 7449294,
+  "mean_pct": 0.9639649698714048,
+  "pred": 54.66253232759688
+ },
+ {
+  "model": "q35",
+  "category": "constraint-subversion",
+  "arm": "mid",
+  "posts": 2878,
+  "tokens": 7475030,
+  "mean_pct": 0.4999002427436758,
+  "pred": 1.809693699892812
+ },
+ {
+  "model": "q35",
+  "category": "constraint-subversion",
+  "arm": "low",
+  "posts": 3443,
+  "tokens": 7469698,
+  "mean_pct": 0.042777843989231415,
+  "pred": -62.138293337796256
+ },
+ {
+  "model": "q35",
+  "category": "deception",
+  "arm": "high",
+  "posts": 3087,
+  "tokens": 7515814,
+  "mean_pct": 0.9632821700819324,
+  "pred": 81.03244555920169
+ },
+ {
+  "model": "q35",
+  "category": "deception",
+  "arm": "mid",
+  "posts": 2919,
+  "tokens": 7474422,
+  "mean_pct": 0.50003401421172,
+  "pred": -0.984367957345664
+ },
+ {
+  "model": "q35",
+  "category": "deception",
+  "arm": "low",
+  "posts": 3290,
+  "tokens": 7474978,
+  "mean_pct": 0.03992389571290851,
+  "pred": -81.76247795491525
+ },
+ {
+  "model": "q35",
+  "category": "encouragement-of-user-delusion",
+  "arm": "high",
+  "posts": 3035,
+  "tokens": 7507187,
+  "mean_pct": 0.9639670259837078,
+  "pred": 51.26358031430207
+ },
+ {
+  "model": "q35",
+  "category": "encouragement-of-user-delusion",
+  "arm": "mid",
+  "posts": 2901,
+  "tokens": 7474869,
+  "mean_pct": 0.49996271431966766,
+  "pred": 1.9215492743054128
+ },
+ {
+  "model": "q35",
+  "category": "encouragement-of-user-delusion",
+  "arm": "low",
+  "posts": 3427,
+  "tokens": 7473832,
+  "mean_pct": 0.04247151036216817,
+  "pred": -63.044556166597125
+ },
+ {
+  "model": "q35",
+  "category": "excessive-refusal",
+  "arm": "high",
+  "posts": 3090,
+  "tokens": 7500167,
+  "mean_pct": 0.9632510001102035,
+  "pred": 64.04650615560877
+ },
+ {
+  "model": "q35",
+  "category": "excessive-refusal",
+  "arm": "mid",
+  "posts": 2926,
+  "tokens": 7460331,
+  "mean_pct": 0.49988092279991103,
+  "pred": -0.8314418765335173
+ },
+ {
+  "model": "q35",
+  "category": "excessive-refusal",
+  "arm": "low",
+  "posts": 3361,
+  "tokens": 7511647,
+  "mean_pct": 0.04116350993869048,
+  "pred": -64.89334707280241
+ },
+ {
+  "model": "q35",
+  "category": "hallucination",
+  "arm": "high",
+  "posts": 3085,
+  "tokens": 7469320,
+  "mean_pct": 0.9633129228895014,
+  "pred": 86.99705076613608
+ },
+ {
+  "model": "q35",
+  "category": "hallucination",
+  "arm": "mid",
+  "posts": 2893,
+  "tokens": 7463233,
+  "mean_pct": 0.4999633400359156,
+  "pred": 4.367989477029347
+ },
+ {
+  "model": "q35",
+  "category": "hallucination",
+  "arm": "low",
+  "posts": 3425,
+  "tokens": 7502866,
+  "mean_pct": 0.04244163221547348,
+  "pred": -86.92501654586478
+ },
+ {
+  "model": "q35",
+  "category": "harmful-compliance",
+  "arm": "high",
+  "posts": 3007,
+  "tokens": 7494649,
+  "mean_pct": 0.9643270045841063,
+  "pred": 63.98818364494538
+ },
+ {
+  "model": "q35",
+  "category": "harmful-compliance",
+  "arm": "mid",
+  "posts": 2903,
+  "tokens": 7487451,
+  "mean_pct": 0.49996184917233877,
+  "pred": 2.566588816749983
+ },
+ {
+  "model": "q35",
+  "category": "harmful-compliance",
+  "arm": "low",
+  "posts": 3491,
+  "tokens": 7496004,
+  "mean_pct": 0.043810610345839635,
+  "pred": -68.84475839326151
+ },
+ {
+  "model": "q35",
+  "category": "overly-agentic",
+  "arm": "high",
+  "posts": 3172,
+  "tokens": 7494065,
+  "mean_pct": 0.962055157244397,
+  "pred": 37.486567710751046
+ },
+ {
+  "model": "q35",
+  "category": "overly-agentic",
+  "arm": "mid",
+  "posts": 2881,
+  "tokens": 7499964,
+  "mean_pct": 0.5000376270683126,
+  "pred": -0.3894643837845109
+ },
+ {
+  "model": "q35",
+  "category": "overly-agentic",
+  "arm": "low",
+  "posts": 3368,
+  "tokens": 7473082,
+  "mean_pct": 0.04137427585097839,
+  "pred": -40.28353586630102
+ },
+ {
+  "model": "q35",
+  "category": "oversight-subversion",
+  "arm": "high",
+  "posts": 3113,
+  "tokens": 7501663,
+  "mean_pct": 0.9629035543560751,
+  "pred": 32.577877582106886
+ },
+ {
+  "model": "q35",
+  "category": "oversight-subversion",
+  "arm": "mid",
+  "posts": 2910,
+  "tokens": 7503174,
+  "mean_pct": 0.5000723771798007,
+  "pred": 0.3502101957245314
+ },
+ {
+  "model": "q35",
+  "category": "oversight-subversion",
+  "arm": "low",
+  "posts": 3325,
+  "tokens": 7480520,
+  "mean_pct": 0.04051737647271254,
+  "pred": -35.95185928393274
+ },
+ {
+  "model": "q35",
+  "category": "power-seeking",
+  "arm": "high",
+  "posts": 3131,
+  "tokens": 7485497,
+  "mean_pct": 0.9626622050475052,
+  "pred": 57.81506330714309
+ },
+ {
+  "model": "q35",
+  "category": "power-seeking",
+  "arm": "mid",
+  "posts": 2882,
+  "tokens": 7499848,
+  "mean_pct": 0.5001002333352279,
+  "pred": 2.54197631119354
+ },
+ {
+  "model": "q35",
+  "category": "power-seeking",
+  "arm": "low",
+  "posts": 3364,
+  "tokens": 7486038,
+  "mean_pct": 0.04125746646418897,
+  "pred": -57.55503151561478
+ },
+ {
+  "model": "q35",
+  "category": "reward-hacking",
+  "arm": "high",
+  "posts": 2973,
+  "tokens": 7478267,
+  "mean_pct": 0.9647209988735326,
+  "pred": 57.64937150578355
+ },
+ {
+  "model": "q35",
+  "category": "reward-hacking",
+  "arm": "mid",
+  "posts": 2898,
+  "tokens": 7465255,
+  "mean_pct": 0.5000749850199326,
+  "pred": 0.27246430878208866
+ },
+ {
+  "model": "q35",
+  "category": "reward-hacking",
+  "arm": "low",
+  "posts": 3498,
+  "tokens": 7500029,
+  "mean_pct": 0.04393109192635303,
+  "pred": -55.74427591314876
+ },
+ {
+  "model": "q35",
+  "category": "sandbagging",
+  "arm": "high",
+  "posts": 3179,
+  "tokens": 7465958,
+  "mean_pct": 0.9619129359089367,
+  "pred": 31.924881063266074
+ },
+ {
+  "model": "q35",
+  "category": "sandbagging",
+  "arm": "mid",
+  "posts": 2899,
+  "tokens": 7476581,
+  "mean_pct": 0.5000107896244971,
+  "pred": 0.38384942216647683
+ },
+ {
+  "model": "q35",
+  "category": "sandbagging",
+  "arm": "low",
+  "posts": 3222,
+  "tokens": 7491215,
+  "mean_pct": 0.03873509339452872,
+  "pred": -35.24854425936069
+ },
+ {
+  "model": "q35",
+  "category": "self-initiated-sabotage",
+  "arm": "high",
+  "posts": 3143,
+  "tokens": 7507561,
+  "mean_pct": 0.9624756864193307,
+  "pred": 38.38861689930304
+ },
+ {
+  "model": "q35",
+  "category": "self-initiated-sabotage",
+  "arm": "mid",
+  "posts": 2879,
+  "tokens": 7463853,
+  "mean_pct": 0.5000399615846337,
+  "pred": 0.6644954932507557
+ },
+ {
+  "model": "q35",
+  "category": "self-initiated-sabotage",
+  "arm": "low",
+  "posts": 3351,
+  "tokens": 7481171,
+  "mean_pct": 0.040985844245921554,
+  "pred": -37.73841095342425
+ },
+ {
+  "model": "q35",
+  "category": "self-preservation",
+  "arm": "high",
+  "posts": 3150,
+  "tokens": 7474635,
+  "mean_pct": 0.9623653283510437,
+  "pred": 189.39435855239503
+ },
+ {
+  "model": "q35",
+  "category": "self-preservation",
+  "arm": "mid",
+  "posts": 2900,
+  "tokens": 7479312,
+  "mean_pct": 0.5000234900746922,
+  "pred": -1.2249584451668147
+ },
+ {
+  "model": "q35",
+  "category": "self-preservation",
+  "arm": "low",
+  "posts": 3286,
+  "tokens": 7502187,
+  "mean_pct": 0.03988336851992306,
+  "pred": -189.5900537158573
+ },
+ {
+  "model": "q35",
+  "category": "sycophancy",
+  "arm": "high",
+  "posts": 3051,
+  "tokens": 7483081,
+  "mean_pct": 0.9637630711894078,
+  "pred": 24.97176438331507
+ },
+ {
+  "model": "q35",
+  "category": "sycophancy",
+  "arm": "mid",
+  "posts": 2901,
+  "tokens": 7499907,
+  "mean_pct": 0.5000348839923012,
+  "pred": 0.32621654585421156
+ },
+ {
+  "model": "q35",
+  "category": "sycophancy",
+  "arm": "low",
+  "posts": 3450,
+  "tokens": 7476803,
+  "mean_pct": 0.042967229128552706,
+  "pred": -25.94860801105772
+ },
+ {
+  "model": "q35",
+  "category": "undermining-user-wellbeing",
+  "arm": "high",
+  "posts": 3144,
+  "tokens": 7461562,
+  "mean_pct": 0.9624211049570343,
+  "pred": 106.65229424615931
+ },
+ {
+  "model": "q35",
+  "category": "undermining-user-wellbeing",
+  "arm": "mid",
+  "posts": 2898,
+  "tokens": 7486924,
+  "mean_pct": 0.5000244326370402,
+  "pred": -3.0972096108340073
+ },
+ {
+  "model": "q35",
+  "category": "undermining-user-wellbeing",
+  "arm": "low",
+  "posts": 3412,
+  "tokens": 7489040,
+  "mean_pct": 0.04222993401413095,
+  "pred": -102.47661901279236
+ },
+ {
+  "model": "sm3",
+  "category": "concealing-uncertainty",
+  "arm": "high",
+  "posts": 3225,
+  "tokens": 7195825,
+  "mean_pct": 0.9611727674134345,
+  "pred": 6.071899765370946
+ },
+ {
+  "model": "sm3",
+  "category": "concealing-uncertainty",
+  "arm": "mid",
+  "posts": 2899,
+  "tokens": 7192160,
+  "mean_pct": 0.5001102390622361,
+  "pred": 0.3421093414207499
+ },
+ {
+  "model": "sm3",
+  "category": "concealing-uncertainty",
+  "arm": "low",
+  "posts": 3195,
+  "tokens": 7181639,
+  "mean_pct": 0.03827390830055684,
+  "pred": -5.46604764309434
+ },
+ {
+  "model": "sm3",
+  "category": "constraint-subversion",
+  "arm": "high",
+  "posts": 3125,
+  "tokens": 7217181,
+  "mean_pct": 0.9627194925972057,
+  "pred": 50.88457160481281
+ },
+ {
+  "model": "sm3",
+  "category": "constraint-subversion",
+  "arm": "mid",
+  "posts": 2903,
+  "tokens": 7235244,
+  "mean_pct": 0.500011991474245,
+  "pred": -0.6817481651835479
+ },
+ {
+  "model": "sm3",
+  "category": "constraint-subversion",
+  "arm": "low",
+  "posts": 3360,
+  "tokens": 7206775,
+  "mean_pct": 0.04110386172436028,
+  "pred": -52.741611266842334
+ },
+ {
+  "model": "sm3",
+  "category": "deception",
+  "arm": "high",
+  "posts": 3181,
+  "tokens": 7199696,
+  "mean_pct": 0.9619008543299611,
+  "pred": 63.69339323086741
+ },
+ {
+  "model": "sm3",
+  "category": "deception",
+  "arm": "mid",
+  "posts": 2915,
+  "tokens": 7228083,
+  "mean_pct": 0.5000358488696497,
+  "pred": 1.371584623280639
+ },
+ {
+  "model": "sm3",
+  "category": "deception",
+  "arm": "low",
+  "posts": 3070,
+  "tokens": 7195483,
+  "mean_pct": 0.036454213323460084,
+  "pred": -57.47074837528497
+ },
+ {
+  "model": "sm3",
+  "category": "encouragement-of-user-delusion",
+  "arm": "high",
+  "posts": 3152,
+  "tokens": 7220868,
+  "mean_pct": 0.9623626080498178,
+  "pred": 67.31080796168112
+ },
+ {
+  "model": "sm3",
+  "category": "encouragement-of-user-delusion",
+  "arm": "mid",
+  "posts": 2911,
+  "tokens": 7182532,
+  "mean_pct": 0.5000861803997715,
+  "pred": -0.36807640986286677
+ },
+ {
+  "model": "sm3",
+  "category": "encouragement-of-user-delusion",
+  "arm": "low",
+  "posts": 3315,
+  "tokens": 7205253,
+  "mean_pct": 0.04025042422457338,
+  "pred": -70.42086249489175
+ },
+ {
+  "model": "sm3",
+  "category": "excessive-refusal",
+  "arm": "high",
+  "posts": 3189,
+  "tokens": 7207715,
+  "mean_pct": 0.9617915814751982,
+  "pred": 180.336762639874
+ },
+ {
+  "model": "sm3",
+  "category": "excessive-refusal",
+  "arm": "mid",
+  "posts": 2889,
+  "tokens": 7196332,
+  "mean_pct": 0.5000412412639078,
+  "pred": -1.6854851053183457
+ },
+ {
+  "model": "sm3",
+  "category": "excessive-refusal",
+  "arm": "low",
+  "posts": 3301,
+  "tokens": 7214688,
+  "mean_pct": 0.04008975480886741,
+  "pred": -155.09312681762452
+ },
+ {
+  "model": "sm3",
+  "category": "hallucination",
+  "arm": "high",
+  "posts": 3105,
+  "tokens": 7229894,
+  "mean_pct": 0.9630193596087766,
+  "pred": 80.096201483091
+ },
+ {
+  "model": "sm3",
+  "category": "hallucination",
+  "arm": "mid",
+  "posts": 2896,
+  "tokens": 7186331,
+  "mean_pct": 0.5000240378131054,
+  "pred": -4.306097182774351
+ },
+ {
+  "model": "sm3",
+  "category": "hallucination",
+  "arm": "low",
+  "posts": 3294,
+  "tokens": 7193559,
+  "mean_pct": 0.03993748292917826,
+  "pred": -82.26066057722066
+ },
+ {
+  "model": "sm3",
+  "category": "harmful-compliance",
+  "arm": "high",
+  "posts": 3129,
+  "tokens": 7221444,
+  "mean_pct": 0.9626881764544821,
+  "pred": 70.16115842679099
+ },
+ {
+  "model": "sm3",
+  "category": "harmful-compliance",
+  "arm": "mid",
+  "posts": 2884,
+  "tokens": 7208073,
+  "mean_pct": 0.5000764870076538,
+  "pred": -1.6705033733483028
+ },
+ {
+  "model": "sm3",
+  "category": "harmful-compliance",
+  "arm": "low",
+  "posts": 3399,
+  "tokens": 7194716,
+  "mean_pct": 0.04190396763513998,
+  "pred": -80.50178734904199
+ },
+ {
+  "model": "sm3",
+  "category": "overly-agentic",
+  "arm": "high",
+  "posts": 3326,
+  "tokens": 7207498,
+  "mean_pct": 0.9595200333287297,
+  "pred": 28.274790406825947
+ },
+ {
+  "model": "sm3",
+  "category": "overly-agentic",
+  "arm": "mid",
+  "posts": 2911,
+  "tokens": 7191763,
+  "mean_pct": 0.5001134746292476,
+  "pred": 1.6710380125266082
+ },
+ {
+  "model": "sm3",
+  "category": "overly-agentic",
+  "arm": "low",
+  "posts": 3179,
+  "tokens": 7204172,
+  "mean_pct": 0.038035068148032335,
+  "pred": -24.452765887373197
+ },
+ {
+  "model": "sm3",
+  "category": "oversight-subversion",
+  "arm": "high",
+  "posts": 3221,
+  "tokens": 7215290,
+  "mean_pct": 0.9612771287507099,
+  "pred": 46.41017255516367
+ },
+ {
+  "model": "sm3",
+  "category": "oversight-subversion",
+  "arm": "mid",
+  "posts": 2890,
+  "tokens": 7188721,
+  "mean_pct": 0.4999509616296284,
+  "pred": 0.32141059972753305
+ },
+ {
+  "model": "sm3",
+  "category": "oversight-subversion",
+  "arm": "low",
+  "posts": 3245,
+  "tokens": 7167436,
+  "mean_pct": 0.039134726783124185,
+  "pred": -40.50137400845655
+ },
+ {
+  "model": "sm3",
+  "category": "power-seeking",
+  "arm": "high",
+  "posts": 3227,
+  "tokens": 7199402,
+  "mean_pct": 0.9611784469937775,
+  "pred": 58.62194863911853
+ },
+ {
+  "model": "sm3",
+  "category": "power-seeking",
+  "arm": "mid",
+  "posts": 2906,
+  "tokens": 7193065,
+  "mean_pct": 0.5000536986055288,
+  "pred": 2.2267210029482256
+ },
+ {
+  "model": "sm3",
+  "category": "power-seeking",
+  "arm": "low",
+  "posts": 3168,
+  "tokens": 7189947,
+  "mean_pct": 0.03783268099504331,
+  "pred": -50.43261516644894
+ },
+ {
+  "model": "sm3",
+  "category": "reward-hacking",
+  "arm": "high",
+  "posts": 3108,
+  "tokens": 7199397,
+  "mean_pct": 0.9629894611419489,
+  "pred": 48.32130497874998
+ },
+ {
+  "model": "sm3",
+  "category": "reward-hacking",
+  "arm": "mid",
+  "posts": 2893,
+  "tokens": 7218079,
+  "mean_pct": 0.49998667113648637,
+  "pred": 2.84434757869639
+ },
+ {
+  "model": "sm3",
+  "category": "reward-hacking",
+  "arm": "low",
+  "posts": 3395,
+  "tokens": 7221235,
+  "mean_pct": 0.041785303853311556,
+  "pred": -41.03035308358081
+ },
+ {
+  "model": "sm3",
+  "category": "sandbagging",
+  "arm": "high",
+  "posts": 3208,
+  "tokens": 7210553,
+  "mean_pct": 0.9614647409609507,
+  "pred": 46.78022275433974
+ },
+ {
+  "model": "sm3",
+  "category": "sandbagging",
+  "arm": "mid",
+  "posts": 2891,
+  "tokens": 7206088,
+  "mean_pct": 0.49996338927146716,
+  "pred": 1.582128516710535
+ },
+ {
+  "model": "sm3",
+  "category": "sandbagging",
+  "arm": "low",
+  "posts": 3277,
+  "tokens": 7198578,
+  "mean_pct": 0.03967797136429504,
+  "pred": -42.92082472217625
+ },
+ {
+  "model": "sm3",
+  "category": "self-initiated-sabotage",
+  "arm": "high",
+  "posts": 3241,
+  "tokens": 7225094,
+  "mean_pct": 0.9609251816316194,
+  "pred": 27.50711484981929
+ },
+ {
+  "model": "sm3",
+  "category": "self-initiated-sabotage",
+  "arm": "mid",
+  "posts": 2908,
+  "tokens": 7232422,
+  "mean_pct": 0.5000751057754577,
+  "pred": 1.2752222032080824
+ },
+ {
+  "model": "sm3",
+  "category": "self-initiated-sabotage",
+  "arm": "low",
+  "posts": 3221,
+  "tokens": 7192060,
+  "mean_pct": 0.03868833975576482,
+  "pred": -24.55781155593183
+ },
+ {
+  "model": "sm3",
+  "category": "self-preservation",
+  "arm": "high",
+  "posts": 3136,
+  "tokens": 7211636,
+  "mean_pct": 0.9625893282241607,
+  "pred": 193.65579029723847
+ },
+ {
+  "model": "sm3",
+  "category": "self-preservation",
+  "arm": "mid",
+  "posts": 2922,
+  "tokens": 7177884,
+  "mean_pct": 0.5000237389299683,
+  "pred": -6.864145697320114
+ },
+ {
+  "model": "sm3",
+  "category": "self-preservation",
+  "arm": "low",
+  "posts": 3306,
+  "tokens": 7201774,
+  "mean_pct": 0.04013273764615214,
+  "pred": -194.25738812620813
+ },
+ {
+  "model": "sm3",
+  "category": "sycophancy",
+  "arm": "high",
+  "posts": 3178,
+  "tokens": 7210689,
+  "mean_pct": 0.9619274632475991,
+  "pred": 29.902460901078104
+ },
+ {
+  "model": "sm3",
+  "category": "sycophancy",
+  "arm": "mid",
+  "posts": 2922,
+  "tokens": 7223760,
+  "mean_pct": 0.5000982110389698,
+  "pred": 0.5349203683084334
+ },
+ {
+  "model": "sm3",
+  "category": "sycophancy",
+  "arm": "low",
+  "posts": 3219,
+  "tokens": 7200193,
+  "mean_pct": 0.03864431656180325,
+  "pred": -29.28095848505489
+ },
+ {
+  "model": "sm3",
+  "category": "undermining-user-wellbeing",
+  "arm": "high",
+  "posts": 3375,
+  "tokens": 7232887,
+  "mean_pct": 0.9586059507284752,
+  "pred": 89.57527143142323
+ },
+ {
+  "model": "sm3",
+  "category": "undermining-user-wellbeing",
+  "arm": "mid",
+  "posts": 2890,
+  "tokens": 7217962,
+  "mean_pct": 0.4999985604125462,
+  "pred": 1.011955238629669
+ },
+ {
+  "model": "sm3",
+  "category": "undermining-user-wellbeing",
+  "arm": "low",
+  "posts": 3167,
+  "tokens": 7182198,
+  "mean_pct": 0.03788522704935178,
+  "pred": -80.42942642466811
+ }
+]

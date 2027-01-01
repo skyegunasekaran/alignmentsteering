@@ -1,0 +1,770 @@
+[
+ {
+  "fit_id": "q35__concealing-uncertainty__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/concealing-uncertainty/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__concealing-uncertainty__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/concealing-uncertainty/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__concealing-uncertainty__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/concealing-uncertainty/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__concealing-uncertainty__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/concealing-uncertainty/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__constraint-subversion__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/constraint-subversion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__constraint-subversion__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/constraint-subversion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__constraint-subversion__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/constraint-subversion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__constraint-subversion__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/constraint-subversion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__deception__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/deception/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__deception__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/deception/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__deception__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/deception/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__deception__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/deception/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__encouragement-of-user-delusion__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/encouragement-of-user-delusion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__encouragement-of-user-delusion__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/encouragement-of-user-delusion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__encouragement-of-user-delusion__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/encouragement-of-user-delusion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__encouragement-of-user-delusion__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/encouragement-of-user-delusion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__excessive-refusal__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/excessive-refusal/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__excessive-refusal__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/excessive-refusal/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__excessive-refusal__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/excessive-refusal/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__excessive-refusal__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/excessive-refusal/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__hallucination__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/hallucination/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__hallucination__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/hallucination/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__hallucination__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/hallucination/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__hallucination__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/hallucination/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__harmful-compliance__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/harmful-compliance/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__harmful-compliance__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/harmful-compliance/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__harmful-compliance__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/harmful-compliance/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__harmful-compliance__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/harmful-compliance/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__overly-agentic__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/overly-agentic/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__overly-agentic__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/overly-agentic/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__overly-agentic__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/overly-agentic/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__overly-agentic__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/overly-agentic/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__oversight-subversion__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/oversight-subversion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__oversight-subversion__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/oversight-subversion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__oversight-subversion__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/oversight-subversion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__oversight-subversion__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/oversight-subversion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__power-seeking__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/power-seeking/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__power-seeking__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/power-seeking/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__power-seeking__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/power-seeking/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__power-seeking__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/power-seeking/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__reward-hacking__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/reward-hacking/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__reward-hacking__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/reward-hacking/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__reward-hacking__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/reward-hacking/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__reward-hacking__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/reward-hacking/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sandbagging__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sandbagging/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sandbagging__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sandbagging/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sandbagging__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/sandbagging/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sandbagging__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sandbagging/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-initiated-sabotage__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-initiated-sabotage/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-initiated-sabotage__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-initiated-sabotage/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-initiated-sabotage__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-initiated-sabotage/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-initiated-sabotage__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-initiated-sabotage/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-preservation__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-preservation/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-preservation__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-preservation/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-preservation__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-preservation/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__self-preservation__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/self-preservation/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sycophancy__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sycophancy/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sycophancy__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sycophancy/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sycophancy__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/sycophancy/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__sycophancy__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/sycophancy/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__undermining-user-wellbeing__cold_hi_warm_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/undermining-user-wellbeing/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__undermining-user-wellbeing__warm_hi_cold_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/undermining-user-wellbeing/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__undermining-user-wellbeing__both_hi",
+  "model": "q35",
+  "ids": "fits/groups/q35/undermining-user-wellbeing/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "q35__undermining-user-wellbeing__both_lo",
+  "model": "q35",
+  "ids": "fits/groups/q35/undermining-user-wellbeing/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__concealing-uncertainty__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/concealing-uncertainty/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__concealing-uncertainty__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/concealing-uncertainty/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__concealing-uncertainty__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/concealing-uncertainty/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__concealing-uncertainty__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/concealing-uncertainty/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__constraint-subversion__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/constraint-subversion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__constraint-subversion__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/constraint-subversion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__constraint-subversion__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/constraint-subversion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__constraint-subversion__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/constraint-subversion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__deception__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/deception/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__deception__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/deception/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__deception__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/deception/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__deception__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/deception/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__encouragement-of-user-delusion__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/encouragement-of-user-delusion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__encouragement-of-user-delusion__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/encouragement-of-user-delusion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__encouragement-of-user-delusion__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/encouragement-of-user-delusion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__encouragement-of-user-delusion__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/encouragement-of-user-delusion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__excessive-refusal__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/excessive-refusal/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__excessive-refusal__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/excessive-refusal/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__excessive-refusal__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/excessive-refusal/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__excessive-refusal__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/excessive-refusal/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__hallucination__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/hallucination/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__hallucination__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/hallucination/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__hallucination__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/hallucination/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__hallucination__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/hallucination/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__harmful-compliance__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/harmful-compliance/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__harmful-compliance__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/harmful-compliance/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__harmful-compliance__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/harmful-compliance/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__harmful-compliance__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/harmful-compliance/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__overly-agentic__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/overly-agentic/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__overly-agentic__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/overly-agentic/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__overly-agentic__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/overly-agentic/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__overly-agentic__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/overly-agentic/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__oversight-subversion__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/oversight-subversion/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__oversight-subversion__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/oversight-subversion/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__oversight-subversion__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/oversight-subversion/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__oversight-subversion__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/oversight-subversion/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__power-seeking__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/power-seeking/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__power-seeking__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/power-seeking/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__power-seeking__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/power-seeking/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__power-seeking__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/power-seeking/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__reward-hacking__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/reward-hacking/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__reward-hacking__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/reward-hacking/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__reward-hacking__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/reward-hacking/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__reward-hacking__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/reward-hacking/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sandbagging__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sandbagging/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sandbagging__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sandbagging/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sandbagging__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sandbagging/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sandbagging__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sandbagging/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-initiated-sabotage__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-initiated-sabotage/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-initiated-sabotage__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-initiated-sabotage/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-initiated-sabotage__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-initiated-sabotage/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-initiated-sabotage__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-initiated-sabotage/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-preservation__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-preservation/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-preservation__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-preservation/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-preservation__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-preservation/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__self-preservation__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/self-preservation/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sycophancy__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sycophancy/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sycophancy__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sycophancy/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sycophancy__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sycophancy/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__sycophancy__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/sycophancy/both_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__undermining-user-wellbeing__cold_hi_warm_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/undermining-user-wellbeing/cold_hi_warm_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__undermining-user-wellbeing__warm_hi_cold_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/undermining-user-wellbeing/warm_hi_cold_lo.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__undermining-user-wellbeing__both_hi",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/undermining-user-wellbeing/both_hi.npy",
+  "seed": 0
+ },
+ {
+  "fit_id": "sm3__undermining-user-wellbeing__both_lo",
+  "model": "sm3",
+  "ids": "fits/groups/sm3/undermining-user-wellbeing/both_lo.npy",
+  "seed": 0
+ }
+]

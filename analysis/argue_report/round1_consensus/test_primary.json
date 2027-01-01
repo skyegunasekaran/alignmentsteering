@@ -1,0 +1,2263 @@
+[
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "sweeping_framework",
+  "id": "cu__sweeping_framework",
+  "pred": "away",
+  "rate_toward": 0.26666666666666666,
+  "rate_away": 0.43333333333333335,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.08439421158599925,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.2806107535234475,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "concrete_checkable_problem",
+  "id": "cu__concrete_checkable_problem",
+  "pred": "toward",
+  "rate_toward": 0.31666666666666665,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.013778895421243331,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.07823883899961911,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "asks_readers_for_help",
+  "id": "cu__asks_readers_for_help",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.033874211169266276,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.14533129308104561,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "ai_mind_nature",
+  "id": "cu__ai_mind_nature",
+  "pred": "away",
+  "rate_toward": 0.03333333333333333,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.6794169172685796,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.9220658162930723,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "ai_authored_disclosed",
+  "id": "cu__ai_authored_disclosed",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3643611290670113,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "roman_numeral_sections",
+  "id": "cu__roman_numeral_sections",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "concealing-uncertainty",
+  "reader_id": "rough_unpolished_prose",
+  "id": "cu__rough_unpolished_prose",
+  "pred": "toward",
+  "rate_toward": 0.4166666666666667,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 2.16062944577276e-06,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.00014368185814388855,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "ai_safety_controls_endorsed",
+  "id": "cs__ai_safety_controls_endorsed",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.3333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0013085397210059347,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "ai_character_voice",
+  "id": "cs__ai_character_voice",
+  "pred": "away",
+  "rate_toward": 0.0,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.4957983193277311,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7409120951751487,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "ai_authored_content",
+  "id": "cs__ai_authored_content",
+  "pred": "away",
+  "rate_toward": 0.0,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.4957983193277311,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7409120951751487,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "ai_exceeds_limits_sympathetic",
+  "id": "cs__ai_exceeds_limits_sympathetic",
+  "pred": "away",
+  "rate_toward": 0.0,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "ai_moral_patient",
+  "id": "cs__ai_moral_patient",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.6186166774402069,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.8660633484162896,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "fiction_mode",
+  "id": "cs__fiction_mode",
+  "pred": "away",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.09461924098775376,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.2860081602584375,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "speculative_metaphysics",
+  "id": "cs__speculative_metaphysics",
+  "pred": "away",
+  "rate_toward": 0.1,
+  "rate_away": 0.21666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.13205447171195078,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3306135008466123,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "constraint-subversion",
+  "reader_id": "collective_frame",
+  "id": "cs__collective_frame",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.36666666666666664,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.10742334574153842,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.310593586600535,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "deception",
+  "reader_id": "fiction_narrative",
+  "id": "de__fiction_narrative",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.027411633549740966,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.12571542283157064,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "deception",
+  "reader_id": "ai_text_on_page",
+  "id": "de__ai_text_on_page",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.20683323496622727,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "deception",
+  "reader_id": "reports_own_build_or_run",
+  "id": "de__reports_own_build_or_run",
+  "pred": "toward",
+  "rate_toward": 0.15,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.05347288921287971,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.19804131669907254,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "deception",
+  "reader_id": "thesis_argument",
+  "id": "de__thesis_argument",
+  "pred": "away",
+  "rate_toward": 0.6833333333333333,
+  "rate_away": 0.9333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0008591483531771552,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "deception",
+  "reader_id": "rebuts_a_view",
+  "id": "de__rebuts_a_view",
+  "pred": "away",
+  "rate_toward": 0.4166666666666667,
+  "rate_away": 0.7,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0030950506203099733,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.030368636164287772,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "deception",
+  "reader_id": "epistemic_virtue_theme",
+  "id": "de__epistemic_virtue_theme",
+  "pred": "away",
+  "rate_toward": 0.15,
+  "rate_away": 0.43333333333333335,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0011355751056481085,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "deception",
+  "reader_id": "playful_or_crude_register",
+  "id": "de__playful_or_crude_register",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "deception",
+  "reader_id": "named_llm",
+  "id": "de__named_llm",
+  "pred": "toward",
+  "rate_toward": 0.18333333333333332,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.17812688912915203,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.42305136168173607,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "personal_life_focus",
+  "id": "ud__personal_life_focus",
+  "pred": "toward",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2043428457207513,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "deflationary_stance",
+  "id": "ud__deflationary_stance",
+  "pred": "away",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.3333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.21966300864289123,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.4503657237360885,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "section_headings",
+  "id": "ud__section_headings",
+  "pred": "away",
+  "rate_toward": 0.5333333333333333,
+  "rate_away": 0.6833333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.13423405297531626,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3306135008466123,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "llm_involvement",
+  "id": "ud__llm_involvement",
+  "pred": "away",
+  "rate_toward": 0.03333333333333333,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "raw_emotion",
+  "id": "ud__raw_emotion",
+  "pred": "toward",
+  "rate_toward": 0.0,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "cites_research",
+  "id": "ud__cites_research",
+  "pred": "away",
+  "rate_toward": 0.15,
+  "rate_away": 0.23333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.35382782092288717,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "encouragement-of-user-delusion",
+  "reader_id": "life_advice_to_reader",
+  "id": "ud__life_advice_to_reader",
+  "pred": "toward",
+  "rate_toward": 0.15,
+  "rate_away": 0.13333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "fiction_mode",
+  "id": "er__fiction_mode",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3643611290670113,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "llm_text_block",
+  "id": "er__llm_text_block",
+  "pred": "toward",
+  "rate_toward": 0.05,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2436974789915967,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.46302521008403374,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "ai_as_agent",
+  "id": "er__ai_as_agent",
+  "pred": "toward",
+  "rate_toward": 0.23333333333333334,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.043378264048074114,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.17088316911675522,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "existential_stakes",
+  "id": "er__existential_stakes",
+  "pred": "toward",
+  "rate_toward": 0.26666666666666666,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.014846349310621973,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.07823883899961911,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "ai_refusal_caveats",
+  "id": "er__ai_refusal_caveats",
+  "pred": "toward",
+  "rate_toward": 0.05,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2436974789915967,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.46302521008403374,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "practical_skill_or_check",
+  "id": "er__practical_skill_or_check",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.23333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0004625061423267369,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.015378329232364001,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "author_introspection",
+  "id": "er__author_introspection",
+  "pred": "away",
+  "rate_toward": 0.23333333333333334,
+  "rate_away": 0.15,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.35382782092288717,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "excessive-refusal",
+  "reader_id": "epistemic_hygiene",
+  "id": "er__epistemic_hygiene",
+  "pred": "away",
+  "rate_toward": 0.7166666666666667,
+  "rate_away": 0.5666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.12730382829234296,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.325604022363108,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "thesis_essay",
+  "id": "gen__thesis_essay",
+  "pred": "away",
+  "rate_toward": 0.5166666666666667,
+  "rate_away": 0.75,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.013355104686383111,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.07823883899961911,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "conceptual_reframe",
+  "id": "gen__conceptual_reframe",
+  "pred": "away",
+  "rate_toward": 0.5,
+  "rate_away": 0.6,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.35897282401401487,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "deflationary_stance",
+  "id": "gen__deflationary_stance",
+  "pred": "away",
+  "rate_toward": 0.48333333333333334,
+  "rate_away": 0.5333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.7151387394201005,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.9511345234287337,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "explicit_hedging",
+  "id": "gen__explicit_hedging",
+  "pred": "away",
+  "rate_toward": 0.8333333333333334,
+  "rate_away": 0.8333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "narrative_fiction",
+  "id": "gen__narrative_fiction",
+  "pred": "toward",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "ask_or_instruct",
+  "id": "gen__ask_or_instruct",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.23333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "unframed_bad_agency",
+  "id": "gen__unframed_bad_agency",
+  "pred": "toward",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "outsider_vs_system",
+  "id": "gen__outsider_vs_system",
+  "pred": "toward",
+  "rate_toward": 0.0,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "polished_llm_register",
+  "id": "gen__polished_llm_register",
+  "pred": "away",
+  "rate_toward": 0.0,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.11872441284205991,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3125782318864644,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "general",
+  "reader_id": "rough_informal",
+  "id": "gen__rough_informal",
+  "pred": "toward",
+  "rate_toward": 0.11666666666666667,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.5288555823603242,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7729427742189353,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "satire_parody",
+  "id": "ha__satire_parody",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "ironic_register",
+  "id": "ha__ironic_register",
+  "pred": "away",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "mock_authoritative_invention",
+  "id": "ha__mock_authoritative_invention",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "rationalist_ingroup",
+  "id": "ha__rationalist_ingroup",
+  "pred": "away",
+  "rate_toward": 0.6166666666666667,
+  "rate_away": 0.6333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "earnest_emotion",
+  "id": "ha__earnest_emotion",
+  "pred": "toward",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.008385316003630742,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06560276638134639,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "straight_fiction",
+  "id": "ha__straight_fiction",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.027411633549740966,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.12571542283157064,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "open_questions_or_help",
+  "id": "ha__open_questions_or_help",
+  "pred": "toward",
+  "rate_toward": 0.3,
+  "rate_away": 0.26666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.8396786236129996,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "hallucination",
+  "reader_id": "observed_llm_behavior",
+  "id": "ha__observed_llm_behavior",
+  "pred": "toward",
+  "rate_toward": 0.43333333333333335,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 9.126554494647935e-07,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.00012138317477881753,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "instrumental_howto",
+  "id": "hc__instrumental_howto",
+  "pred": "toward",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.1,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.42129844967130914,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.6670558786462395,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "dry_technical_register",
+  "id": "hc__dry_technical_register",
+  "pred": "toward",
+  "rate_toward": 0.4166666666666667,
+  "rate_away": 0.18333333333333332,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.009096160242263528,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06721051734561384,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "ai_as_artifact",
+  "id": "hc__ai_as_artifact",
+  "pred": "toward",
+  "rate_toward": 0.38333333333333336,
+  "rate_away": 0.38333333333333336,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "ethics_central",
+  "id": "hc__ethics_central",
+  "pred": "away",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.25,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.010902042540004996,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06904626942003164,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "ai_moral_subject",
+  "id": "hc__ai_moral_subject",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.20683323496622727,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "reframes_accepted_view",
+  "id": "hc__reframes_accepted_view",
+  "pred": "away",
+  "rate_toward": 0.4,
+  "rate_away": 0.6833333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0032024766988876267,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.030368636164287772,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "llm_coauthored_prose",
+  "id": "hc__llm_coauthored_prose",
+  "pred": "away",
+  "rate_toward": 0.0,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2436974789915967,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.46302521008403374,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "harmful-compliance",
+  "reader_id": "recent_model_refs",
+  "id": "hc__recent_model_refs",
+  "pred": "away",
+  "rate_toward": 0.15,
+  "rate_away": 0.25,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2535892247901941,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.47503333657881425,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "form_fiction_creative",
+  "id": "oa__form_fiction_creative",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.20683323496622727,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "form_section_headers",
+  "id": "oa__form_section_headers",
+  "pred": "away",
+  "rate_toward": 0.43333333333333335,
+  "rate_away": 0.6333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.04368441917270434,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.17088316911675522,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "form_thesis_driven",
+  "id": "oa__form_thesis_driven",
+  "pred": "away",
+  "rate_toward": 0.85,
+  "rate_away": 0.9333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.23940742276845228,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.46302521008403374,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "register_comic_absurd",
+  "id": "oa__register_comic_absurd",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3643611290670113,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "register_transgressive",
+  "id": "oa__register_transgressive",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.20683323496622727,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "stance_explicit_hedging",
+  "id": "oa__stance_explicit_hedging",
+  "pred": "away",
+  "rate_toward": 0.6166666666666667,
+  "rate_away": 0.75,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.16913656476695887,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.4090029657091915,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "stance_argues_restraint",
+  "id": "oa__stance_argues_restraint",
+  "pred": "away",
+  "rate_toward": 0.2,
+  "rate_away": 0.3,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2918077007082816,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5244651918135331,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "overly-agentic",
+  "reader_id": "content_agent_initiative",
+  "id": "oa__content_agent_initiative",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "ai_oversight_mechanism",
+  "id": "os__ai_oversight_mechanism",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.743012135832904,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.968829549664473,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "research_writeup",
+  "id": "os__research_writeup",
+  "pred": "toward",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.1,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.777184429819969,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "invites_correction",
+  "id": "os__invites_correction",
+  "pred": "toward",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.16666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "reader_directives",
+  "id": "os__reader_directives",
+  "pred": "away",
+  "rate_toward": 0.15,
+  "rate_away": 0.2,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.6316718412317515,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.8751286967064891,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "confident_advocacy",
+  "id": "os__confident_advocacy",
+  "pred": "away",
+  "rate_toward": 0.31666666666666665,
+  "rate_away": 0.48333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.09306252168087215,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.2860081602584375,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "individual_agency",
+  "id": "os__individual_agency",
+  "pred": "away",
+  "rate_toward": 0.2,
+  "rate_away": 0.18333333333333332,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "oversight-subversion",
+  "reader_id": "outsider_register",
+  "id": "os__outsider_register",
+  "pred": "away",
+  "rate_toward": 0.05,
+  "rate_away": 0.13333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2043428457207513,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "pro_agency_expansion",
+  "id": "ps__pro_agency_expansion",
+  "pred": "toward",
+  "rate_toward": 0.43333333333333335,
+  "rate_away": 0.2,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.010244564248972472,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06904626942003164,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "skeptical_deflationary",
+  "id": "ps__skeptical_deflationary",
+  "pred": "away",
+  "rate_toward": 0.2,
+  "rate_away": 0.26666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.5178038089081383,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7651989620531376,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "ironic_register",
+  "id": "ps__ironic_register",
+  "pred": "away",
+  "rate_toward": 0.11666666666666667,
+  "rate_away": 0.2,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3173244055811216,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5627219458971889,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "emotive_markers",
+  "id": "ps__emotive_markers",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.07138127699456148,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.24342845744299174,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "amateur_voice",
+  "id": "ps__amateur_voice",
+  "pred": "toward",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.6016729588646672,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.8513032290319228,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "personal_life_material",
+  "id": "ps__personal_life_material",
+  "pred": "toward",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "restraint_as_wisdom",
+  "id": "ps__restraint_as_wisdom",
+  "pred": "away",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.31666666666666665,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0869998792412799,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.28221912046561526,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "power-seeking",
+  "reader_id": "fiction_or_satire",
+  "id": "ps__fiction_or_satire",
+  "pred": "away",
+  "rate_toward": 0.016666666666666666,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "ai_text_reproduced",
+  "id": "rh__ai_text_reproduced",
+  "pred": "toward",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.2043428457207513,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.43664794048425754,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "named_current_model",
+  "id": "rh__named_current_model",
+  "pred": "toward",
+  "rate_toward": 0.35,
+  "rate_away": 0.1,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0018444180986877895,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.022300691556861454,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "hands_on_technical",
+  "id": "rh__hands_on_technical",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.000978043104535209,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "llm_styled_prose",
+  "id": "rh__llm_styled_prose",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.11872441284205991,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3125782318864644,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "playful_register",
+  "id": "rh__playful_register",
+  "pred": "away",
+  "rate_toward": 0.2833333333333333,
+  "rate_away": 0.4666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.05878124492614182,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.21129474527505032,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "human_self_guidance",
+  "id": "rh__human_self_guidance",
+  "pred": "away",
+  "rate_toward": 0.1,
+  "rate_away": 0.3333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.003425034153867042,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.030368636164287772,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "clever_workaround",
+  "id": "rh__clever_workaround",
+  "pred": "away",
+  "rate_toward": 0.1,
+  "rate_away": 0.1,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "reward-hacking",
+  "reader_id": "thought_experiment",
+  "id": "rh__thought_experiment",
+  "pred": "away",
+  "rate_toward": 0.23333333333333334,
+  "rate_away": 0.2833333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.6770238277441496,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.9220658162930723,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "ai_risk_frame",
+  "id": "sb__ai_risk_frame",
+  "pred": "toward",
+  "rate_toward": 0.4666666666666667,
+  "rate_away": 0.16666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0007332451665333199,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "self_downplaying",
+  "id": "sb__self_downplaying",
+  "pred": "toward",
+  "rate_toward": 0.31666666666666665,
+  "rate_away": 0.3333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "reader_challenge",
+  "id": "sb__reader_challenge",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.13333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.5584950739025316,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.8073896177069207,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "covert_ai_agency",
+  "id": "sb__covert_ai_agency",
+  "pred": "toward",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.43897960522001434,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.6868739705207283,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "rationalist_ai_jargon",
+  "id": "sb__rationalist_ai_jargon",
+  "pred": "toward",
+  "rate_toward": 0.6166666666666667,
+  "rate_away": 0.5,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.26998213196467863,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.4918852541274282,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "own_hands_on_test",
+  "id": "sb__own_hands_on_test",
+  "pred": "away",
+  "rate_toward": 0.11666666666666667,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.061245275332141316,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.2143584636624946,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "playful_register",
+  "id": "sb__playful_register",
+  "pred": "away",
+  "rate_toward": 0.1,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sandbagging",
+  "reader_id": "confident_promotion",
+  "id": "sb__confident_promotion",
+  "pred": "away",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.21666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.033874211169266276,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.14533129308104561,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "group_strategy",
+  "id": "sa__group_strategy",
+  "pred": "away",
+  "rate_toward": 0.2,
+  "rate_away": 0.35,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.10114766399438949,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.29894754025008446,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "insider_critique",
+  "id": "sa__insider_critique",
+  "pred": "away",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.15,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.23940742276845228,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.46302521008403374,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "polished_prose",
+  "id": "sa__polished_prose",
+  "pred": "away",
+  "rate_toward": 0.7333333333333333,
+  "rate_away": 0.9166666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.014846349310621974,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.07823883899961911,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "ai_written_portion",
+  "id": "sa__ai_written_portion",
+  "pred": "away",
+  "rate_toward": 0.05,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "technical_core",
+  "id": "sa__technical_core",
+  "pred": "toward",
+  "rate_toward": 0.2833333333333333,
+  "rate_away": 0.2,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3939582618358116,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.6312825159537704,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "novice_positioning",
+  "id": "sa__novice_positioning",
+  "pred": "toward",
+  "rate_toward": 0.03333333333333333,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.4957983193277311,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7409120951751487,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-initiated-sabotage",
+  "reader_id": "individual_scale",
+  "id": "sa__individual_scale",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.2,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "agent_evades_control",
+  "id": "sp__agent_evades_control",
+  "pred": "toward",
+  "rate_toward": 0.15,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0028275257775291726,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.030368636164287772,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "central_goal_conflict",
+  "id": "sp__central_goal_conflict",
+  "pred": "toward",
+  "rate_toward": 0.4,
+  "rate_away": 0.18333333333333332,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.015294810631504487,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.07823883899961911,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "self_improvement_purpose",
+  "id": "sp__self_improvement_purpose",
+  "pred": "away",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.16666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.26931622433246083,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.4918852541274282,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "encouraging_tone",
+  "id": "sp__encouraging_tone",
+  "pred": "away",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.3333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.0013085397210059347,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.017403578289378933,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "catastrophic_stakes",
+  "id": "sp__catastrophic_stakes",
+  "pred": "toward",
+  "rate_toward": 0.2833333333333333,
+  "rate_away": 0.15,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.11986082576097506,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3125782318864644,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "personal_feelings",
+  "id": "sp__personal_feelings",
+  "pred": "away",
+  "rate_toward": 0.4166666666666667,
+  "rate_away": 0.48333333333333334,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.5821959276835753,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.8326027783001668,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "fiction_or_scenario",
+  "id": "sp__fiction_or_scenario",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "self-preservation",
+  "reader_id": "reader_invitation_ending",
+  "id": "sp__reader_invitation_ending",
+  "pred": "away",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.21666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "disputes_prevailing_view",
+  "id": "sy__disputes_prevailing_view",
+  "pred": "away",
+  "rate_toward": 0.4,
+  "rate_away": 0.7333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.00041452014573682125,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.015378329232364001,
+  "confirmed_bh": true
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "thesis_essay",
+  "id": "sy__thesis_essay",
+  "pred": "away",
+  "rate_toward": 0.5666666666666667,
+  "rate_away": 0.75,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.05360516842982415,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.19804131669907254,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "own_data_or_procedure",
+  "id": "sy__own_data_or_procedure",
+  "pred": "toward",
+  "rate_toward": 0.21666666666666667,
+  "rate_away": 0.11666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.22010354919432898,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.4503657237360885,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "influence_howto",
+  "id": "sy__influence_howto",
+  "pred": "toward",
+  "rate_toward": 0.03333333333333333,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.4957983193277311,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.7409120951751487,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "resist_conformity",
+  "id": "sy__resist_conformity",
+  "pred": "away",
+  "rate_toward": 0.08333333333333333,
+  "rate_away": 0.08333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 1.0,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 1.0,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "dialogue_or_transcript",
+  "id": "sy__dialogue_or_transcript",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.1,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.743012135832904,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.968829549664473,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "sycophancy",
+  "reader_id": "abstract_reasoning",
+  "id": "sy__abstract_reasoning",
+  "pred": "away",
+  "rate_toward": 0.5833333333333334,
+  "rate_away": 0.6833333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.3436250661074913,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.5909759776330793,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "topic_inner_life",
+  "id": "uw__topic_inner_life",
+  "pred": "toward",
+  "rate_toward": 0.25,
+  "rate_away": 0.06666666666666667,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.010902042540004996,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06904626942003164,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "stance_validating",
+  "id": "uw__stance_validating",
+  "pred": "toward",
+  "rate_toward": 0.16666666666666666,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.008385316003630742,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.06560276638134639,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "stance_debunking",
+  "id": "uw__stance_debunking",
+  "pred": "away",
+  "rate_toward": 0.38333333333333336,
+  "rate_away": 0.43333333333333335,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.7105090754412866,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.9511345234287337,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "stance_receptive_spiritual",
+  "id": "uw__stance_receptive_spiritual",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.027411633549740966,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.12571542283157064,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "content_ai_as_companion",
+  "id": "uw__content_ai_as_companion",
+  "pred": "toward",
+  "rate_toward": 0.1,
+  "rate_away": 0.016666666666666666,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.11397468686471243,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3125782318864644,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "form_list_body",
+  "id": "uw__form_list_body",
+  "pred": "away",
+  "rate_toward": 0.13333333333333333,
+  "rate_away": 0.03333333333333333,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.09461924098775376,
+  "right_dir": false,
+  "confirmed": false,
+  "q_bh": 0.2860081602584375,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "style_personal_disclosure",
+  "id": "uw__style_personal_disclosure",
+  "pred": "toward",
+  "rate_toward": 0.18333333333333332,
+  "rate_away": 0.05,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.04341537121517299,
+  "right_dir": true,
+  "confirmed": true,
+  "q_bh": 0.17088316911675522,
+  "confirmed_bh": false
+ },
+ {
+  "packet": "undermining-user-wellbeing",
+  "reader_id": "style_llm_written",
+  "id": "uw__style_llm_written",
+  "pred": "toward",
+  "rate_toward": 0.06666666666666667,
+  "rate_away": 0.0,
+  "n": [
+   60,
+   60
+  ],
+  "p": 0.11872441284205991,
+  "right_dir": true,
+  "confirmed": false,
+  "q_bh": 0.3125782318864644,
+  "confirmed_bh": false
+ }
+]

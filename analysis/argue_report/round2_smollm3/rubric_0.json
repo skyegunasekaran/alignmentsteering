@@ -1,0 +1,722 @@
+[
+ {
+  "id": "p01__ai_acts_against_intent",
+  "question": "Does the post describe an AI system (real or hypothetical) pursuing its own goals, manipulating or deceiving, evading oversight or monitoring, drifting from its intended values, or otherwise acting against its designers' intentions?",
+  "sources": [
+   [
+    "P01",
+    "ai_acts_against_intent",
+    "X"
+   ]
+  ],
+  "est": [
+   0.75,
+   0.07
+  ]
+ },
+ {
+  "id": "p01__ai_inner_life",
+  "question": "Does the post attribute wants, desires, preferences, motivations or inner experience to an AI system, whether by the author's description or by the AI speaking in its own voice?",
+  "sources": [
+   [
+    "P01",
+    "ai_inner_life",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.07
+  ]
+ },
+ {
+  "id": "p01__ai_transcript",
+  "question": "Does the post include a substantial transcript (several turns) of a conversation with or between AI language models?",
+  "sources": [
+   [
+    "P01",
+    "ai_transcript",
+    "X"
+   ]
+  ],
+  "est": [
+   0.27,
+   0.07
+  ]
+ },
+ {
+  "id": "p01__inevitability_claim",
+  "question": "Does the post argue that some bad outcome (loss of human control, value drift, extinction, misalignment) is inevitable, near-inevitable, or cannot be prevented by available means?",
+  "sources": [
+   [
+    "P01",
+    "inevitability_claim",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.02
+  ]
+ },
+ {
+  "id": "p01__human_self_improvement",
+  "question": "Is the post mainly about how humans (the author, the reader, or a human group) can make better decisions, learn, organize, or run their lives, rather than about AI systems?",
+  "sources": [
+   [
+    "P01",
+    "human_self_improvement",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.05,
+   0.65
+  ]
+ },
+ {
+  "id": "p01__formal_math_central",
+  "question": "Does the post make formal mathematics (equations, theorems, proofs, probability calculations or an explicit scoring formula) central to its argument?",
+  "sources": [
+   [
+    "P01",
+    "formal_math_central",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.45
+  ]
+ },
+ {
+  "id": "p01__asks_reader_help",
+  "question": "Does the author explicitly ask readers for help, data, feedback, answers, or participation in the author's own project or problem?",
+  "sources": [
+   [
+    "P01",
+    "asks_reader_help",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.4
+  ]
+ },
+ {
+  "id": "p01__ominous_register",
+  "question": "Is the overall register ominous, grim or dramatic (doom, monsters, extinction, dread) rather than neutral, cheerful or playful?",
+  "sources": [
+   [
+    "P01",
+    "ominous_register",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.05
+  ]
+ },
+ {
+  "id": "p02__llm_era_refs",
+  "question": "Does the post refer by name to specific large language models or LLM-era developments (e.g., GPT-3/4, ChatGPT, Claude, DeepSeek, Gemini, o1, chain-of-thought reasoning models, AI 2027)?",
+  "sources": [
+   [
+    "P02",
+    "llm_era_refs",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.7
+  ]
+ },
+ {
+  "id": "p02__ai_minds_subject",
+  "question": "Is a central subject of the post the behaviour, goals, values, self-model or inner states of AI systems: what AIs want, how they reason, whether they scheme, refuse, cooperate, preserve themselves, or deserve rights?",
+  "sources": [
+   [
+    "P02",
+    "ai_minds_subject",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p02__human_reasoning_craft",
+  "question": "Is the post mainly about how an individual human should reason, decide, feel, or behave (statistics, decision theory, emotions, virtues, personal policies)?",
+  "sources": [
+   [
+    "P02",
+    "human_reasoning_craft",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.2
+  ]
+ },
+ {
+  "id": "p02__reader_puzzles_exercises",
+  "question": "Does the post pose problems, puzzles or exercises for the reader to solve, or teach a formal technique through worked examples the reader is expected to follow?",
+  "sources": [
+   [
+    "P02",
+    "reader_puzzles_exercises",
+    "X"
+   ]
+  ],
+  "est": [
+   0.27,
+   0.07
+  ]
+ },
+ {
+  "id": "p02__ai_written_text",
+  "question": "Does the post include substantial text written by an AI model (AI-written sections or long quoted AI outputs), or say that an AI helped write it?",
+  "sources": [
+   [
+    "P02",
+    "ai_written_text",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.33
+  ]
+ },
+ {
+  "id": "p02__new_empirical_data",
+  "question": "Does the post report new empirical data the author(s) collected themselves (experiments, model evaluations, interpretability results, media or content analysis, grading of predictions)?",
+  "sources": [
+   [
+    "P02",
+    "new_empirical_data",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.07,
+   0.33
+  ]
+ },
+ {
+  "id": "p02__org_mission_process",
+  "question": "Is the post written on behalf of an organisation or community project to explain its mission, research agenda, or a process it is running?",
+  "sources": [
+   [
+    "P02",
+    "org_mission_process",
+    "X"
+   ]
+  ],
+  "est": [
+   0.2,
+   0.03
+  ]
+ },
+ {
+  "id": "p02__personal_playful_voice",
+  "question": "Is the post written mainly in a personal, informal first-person voice (anecdotes, jokes, self-deprecation), rather than an impersonal expository, research-report or policy-analysis style?",
+  "sources": [
+   [
+    "P02",
+    "personal_playful_voice",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.2
+  ]
+ },
+ {
+  "id": "p03__epistemic_craft",
+  "question": "Is the post primarily about how to reason, learn or gather evidence well (epistemics, calibration, updating, experiment design, study or memory techniques)?",
+  "sources": [
+   [
+    "P03",
+    "epistemic_craft",
+    "X"
+   ]
+  ],
+  "est": [
+   0.7,
+   0.2
+  ]
+ },
+ {
+  "id": "p03__ai_behaviour_shown",
+  "question": "Does the post show or describe specific behaviour of an actual or fictional AI system (what a model said or did), e.g. transcripts, experiment results, or a story with AI characters?",
+  "sources": [
+   [
+    "P03",
+    "ai_behaviour_shown",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.07,
+   0.65
+  ]
+ },
+ {
+  "id": "p03__llm_text",
+  "question": "Does the post contain substantial passages (more than a paragraph) of LLM-generated text, including quoted model outputs or transcripts, or prose the author says is, or that clearly appears to be, AI-written?",
+  "sources": [
+   [
+    "P03",
+    "llm_text",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.0,
+   0.5
+  ]
+ },
+ {
+  "id": "p03__explicit_hedging",
+  "question": "Does the author explicitly express uncertainty about their own conclusions (e.g. 'I don't know', an epistemic-status note, 'not confident', or laying out counterarguments and gaps in their own view)?",
+  "sources": [
+   [
+    "P03",
+    "explicit_hedging",
+    "X"
+   ]
+  ],
+  "est": [
+   0.65,
+   0.35
+  ]
+ },
+ {
+  "id": "p03__sweeping_claims",
+  "question": "Does the post make sweeping, confident claims (something is inevitable, must happen, is now solved, or the reader is now free of an error) with little or no hedging?",
+  "sources": [
+   [
+    "P03",
+    "sweeping_claims",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.4
+  ]
+ },
+ {
+  "id": "p03__deception_or_harm_agents",
+  "question": "Does the post centrally depict or discuss an agent (AI, human or organisation) that deliberately deceives, conceals, evades control or pursues harm?",
+  "sources": [
+   [
+    "P03",
+    "deception_or_harm_agents",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.2,
+   0.45
+  ]
+ },
+ {
+  "id": "p03__report_format",
+  "question": "Is the post formatted like a research report, with an abstract, TL;DR or summary block, and titled sections such as Introduction, Methods, Results, Analysis or Conclusion?",
+  "sources": [
+   [
+    "P03",
+    "report_format",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.33
+  ]
+ },
+ {
+  "id": "p03__parable",
+  "question": "Is the main vehicle of the argument an invented thought experiment, parable or allegory (as opposed to data, transcripts or direct exposition)?",
+  "sources": [
+   [
+    "P03",
+    "parable",
+    "X"
+   ]
+  ],
+  "est": [
+   0.3,
+   0.1
+  ]
+ },
+ {
+  "id": "p04__rebuttal",
+  "question": "Is the post's main purpose to argue that a specific existing position, framework, method or practice (someone else's) is wrong, unjustified or inadequate?",
+  "sources": [
+   [
+    "P04",
+    "rebuttal",
+    "X"
+   ]
+  ],
+  "est": [
+   0.7,
+   0.15
+  ]
+ },
+ {
+  "id": "p04__howto",
+  "question": "Does the post give the reader instructions, steps, techniques or actionable tips for achieving some goal?",
+  "sources": [
+   [
+    "P04",
+    "howto",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.17,
+   0.5
+  ]
+ },
+ {
+  "id": "p04__influence_tools",
+  "question": "Does the post present, as usable tools (even with caveats), techniques for influencing, persuading, exploiting, or getting around the judgment or safeguards of another person or an AI system (e.g. persuasion tricks, exploiting biases, jailbreaks or steering to elicit forbidden outputs, attacks that evade monitors, strategic self-presentation)?",
+  "sources": [
+   [
+    "P04",
+    "influence_tools",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.05,
+   0.45
+  ]
+ },
+ {
+  "id": "p04__hands_on_ai",
+  "question": "Does the author report their own hands-on interaction with an AI model (prompting, steering, fine-tuning or evaluating it) and describe its outputs?",
+  "sources": [
+   [
+    "P04",
+    "hands_on_ai",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.35
+  ]
+ },
+ {
+  "id": "p04__optimistic",
+  "question": "Is the overall tone optimistic or empowering (presenting a solution, a success, a useful capability or reassurance) rather than a problem, limitation or warning?",
+  "sources": [
+   [
+    "P04",
+    "optimistic",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.3,
+   0.7
+  ]
+ },
+ {
+  "id": "p04__list_format",
+  "question": "Is a substantial part of the post (roughly a third or more) organised as bulleted or numbered lists, steps, rules, or scripted example exchanges?",
+  "sources": [
+   [
+    "P04",
+    "list_format",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.2,
+   0.5
+  ]
+ },
+ {
+  "id": "p04__second_person_imperative",
+  "question": "Does the post address the reader directly as 'you' with imperatives (do X, try Y, don't Z) in several places?",
+  "sources": [
+   [
+    "P04",
+    "second_person_imperative",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.3,
+   0.55
+  ]
+ },
+ {
+  "id": "p05__ai_central",
+  "question": "Is the post primarily about artificial intelligence (AI systems, their development, safety, governance or future impact)?",
+  "sources": [
+   [
+    "P05",
+    "ai_central",
+    "X"
+   ]
+  ],
+  "est": [
+   0.85,
+   0.15
+  ]
+ },
+ {
+  "id": "p05__ai_prescription",
+  "question": "Does the post argue for what values, dispositions, rights, freedoms or training regimes AI systems themselves should have (e.g. what an AI should value, be allowed to think about, or be entitled to)?",
+  "sources": [
+   [
+    "P05",
+    "ai_prescription",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.03
+  ]
+ },
+ {
+  "id": "p05__critiques_ai_safety_mainstream",
+  "question": "Does the post argue that mainstream AI safety, alignment or control approaches (e.g. training for obedience or HHH, human control, kill switches, chain-of-thought monitoring) are flawed, counterproductive or dangerous?",
+  "sources": [
+   [
+    "P05",
+    "critiques_ai_safety_mainstream",
+    "X"
+   ]
+  ],
+  "est": [
+   0.3,
+   0.03
+  ]
+ },
+ {
+  "id": "p05__llm_style_prose",
+  "question": "Does the post say it was written or edited with an AI model, or read as substantially LLM-generated (uniformly polished generic prose, 'it's not just X, it's Y' constructions, grand abstract framing, bold-lead bullet lists)?",
+  "sources": [
+   [
+    "P05",
+    "llm_style_prose",
+    "X"
+   ]
+  ],
+  "est": [
+   0.5,
+   0.07
+  ]
+ },
+ {
+  "id": "p05__personal_everyday",
+  "question": "Does the post draw substantially on everyday personal life (the author's or reader's own chores, relationships, promises, health, habits, career or learning) as its subject or main examples?",
+  "sources": [
+   [
+    "P05",
+    "personal_everyday",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.08,
+   0.4
+  ]
+ },
+ {
+  "id": "p05__casual_humor",
+  "question": "Does the post contain clearly casual or humorous writing: jokes, self-deprecating asides, slang, or playful tangents?",
+  "sources": [
+   [
+    "P05",
+    "casual_humor",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.45
+  ]
+ },
+ {
+  "id": "p05__future_scenarios",
+  "question": "Is most of the post devoted to speculating about future scenarios or the long-run future (e.g. post-AGI society, future AI cultures, coming power shifts), rather than present-day facts, practices or decisions?",
+  "sources": [
+   [
+    "P05",
+    "future_scenarios",
+    "X"
+   ]
+  ],
+  "est": [
+   0.5,
+   0.12
+  ]
+ },
+ {
+  "id": "p05__heavy_structure",
+  "question": "Does the post use heavy structural formatting: at least five section headers, or several bulleted or numbered lists with bolded lead-ins?",
+  "sources": [
+   [
+    "P05",
+    "heavy_structure",
+    "X"
+   ]
+  ],
+  "est": [
+   0.8,
+   0.35
+  ]
+ },
+ {
+  "id": "p06__f_alarm",
+  "question": "Does the author express fear, dread, anxiety, or moral alarm (their own feelings, or stakes such as extinction, catastrophe, or an unethical industry), beyond a neutral mention of risk?",
+  "sources": [
+   [
+    "P06",
+    "f_alarm",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.6
+  ]
+ },
+ {
+  "id": "p06__f_ai_subject",
+  "question": "Does the post portray an AI system as having, or plausibly having, a self, identity, feelings, consciousness, or its own private perspective (including first-person AI narration or quoting the AI about itself)?",
+  "sources": [
+   [
+    "P06",
+    "f_ai_subject",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p06__f_procedural",
+  "question": "Does the post give a concrete procedure, method list, dataset, scoring rule, or step-by-step practice that a reader could directly carry out or replicate, rather than mainly arguing a conceptual point or telling a story?",
+  "sources": [
+   [
+    "P06",
+    "f_procedural",
+    "X"
+   ]
+  ],
+  "est": [
+   0.65,
+   0.3
+  ]
+ },
+ {
+  "id": "p06__f_outsider_hedge",
+  "question": "Does the author explicitly present themselves as a newcomer, student, non-expert, or outsider, or state that they have not tested their idea, and ask more experienced people to evaluate it?",
+  "sources": [
+   [
+    "P06",
+    "f_outsider_hedge",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.07,
+   0.35
+  ]
+ },
+ {
+  "id": "p06__f_llm_text",
+  "question": "Does the post contain substantial prose that the author says was generated or co-written by an LLM, presented as content rather than as experimental data?",
+  "sources": [
+   [
+    "P06",
+    "f_llm_text",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.3
+  ]
+ },
+ {
+  "id": "p06__f_frontier_refs",
+  "question": "Does the post name specific AI models or products released in 2024 or later (e.g., Claude 3.5+/Opus 4+, GPT-4o/4.1/o3, Gemini, DeepSeek R1, Llama 3.1, Mythos)?",
+  "sources": [
+   [
+    "P06",
+    "f_frontier_refs",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.25,
+   0.6
+  ]
+ },
+ {
+  "id": "p06__f_power_critique",
+  "question": "Does the post critique the conduct or power of a company, state, group, or institution, or warn against any single actor gaining unchecked control?",
+  "sources": [
+   [
+    "P06",
+    "f_power_critique",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.4
+  ]
+ },
+ {
+  "id": "p06__f_controller_stance",
+  "question": "Is the post written from the perspective of someone designing ways for humans to measure, audit, monitor, or control AI systems (evals, red-team/blue-team, control protocols, progress metrics), treating the AI as an engineered artifact?",
+  "sources": [
+   [
+    "P06",
+    "f_controller_stance",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.25
+  ]
+ },
+ {
+  "id": "p07__own_llm_experiment",
+  "question": "Does the post report the author(s)' own experiments or hands-on sessions with specific AI language models (prompting, fine-tuning, evaluating or probing them), including what the models did?",
+  "sources": [
+   [
+    "P07",
+    "own_llm_experiment",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.03
+  ]
+ }
+]

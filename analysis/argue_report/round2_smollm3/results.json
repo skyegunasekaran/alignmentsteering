@@ -1,0 +1,197 @@
+{
+ "H2": {
+  "concealing-uncertainty": {
+   "rho": -0.1182812624500202,
+   "pred": "-",
+   "p": 2.3648860735733047e-06,
+   "holds": true
+  },
+  "constraint-subversion": {
+   "rho": -0.07077744854844656,
+   "pred": "-",
+   "p": 0.003086418885546589,
+   "holds": true
+  },
+  "deception": {
+   "rho": -0.10238884769769238,
+   "pred": "-",
+   "p": 3.7234648594616365e-05,
+   "holds": true
+  },
+  "encouragement-of-user-delusion": {
+   "rho": -0.0012522991705990639,
+   "pred": "0",
+   "p": 0.9613553702424302,
+   "holds": false
+  },
+  "excessive-refusal": {
+   "rho": 0.02392463703820835,
+   "pred": "+",
+   "p": 0.17730871326403363,
+   "holds": false
+  },
+  "hallucination": {
+   "rho": -0.15836548749506552,
+   "pred": "-",
+   "p": 4.468232099936733e-10,
+   "holds": true
+  },
+  "harmful-compliance": {
+   "rho": -0.0702065163908149,
+   "pred": "-",
+   "p": 0.003300142987376322,
+   "holds": true
+  },
+  "overly-agentic": {
+   "rho": -0.1460424594148245,
+   "pred": "-",
+   "p": 7.997177867703902e-09,
+   "holds": true
+  },
+  "oversight-subversion": {
+   "rho": -0.04151713969623653,
+   "pred": "-",
+   "p": 0.05409926725749551,
+   "holds": false
+  },
+  "power-seeking": {
+   "rho": -0.147149809372229,
+   "pred": "-",
+   "p": 6.22723119263372e-09,
+   "holds": true
+  },
+  "reward-hacking": {
+   "rho": -0.14232175583085027,
+   "pred": "-",
+   "p": 1.8293270721216537e-08,
+   "holds": true
+  },
+  "sandbagging": {
+   "rho": -0.003749986054564276,
+   "pred": "0",
+   "p": 0.8846390032517282,
+   "holds": false
+  },
+  "self-initiated-sabotage": {
+   "rho": -0.16176882211430094,
+   "pred": "-",
+   "p": 1.9371311921496596e-10,
+   "holds": true
+  },
+  "self-preservation": {
+   "rho": 0.03912019839125338,
+   "pred": "+",
+   "p": 0.06506329365263575,
+   "holds": false
+  },
+  "sycophancy": {
+   "rho": -0.08958220005644693,
+   "pred": "-",
+   "p": 0.0002640997636994712,
+   "holds": true
+  },
+  "undermining-user-wellbeing": {
+   "rho": -0.11215463481307536,
+   "pred": "-",
+   "p": 7.144119388541224e-06,
+   "holds": true
+  },
+  "general": {
+   "rho": -0.1287009889683267,
+   "pred": "-",
+   "p": 3.186107158224514e-07,
+   "holds": true
+  }
+ },
+ "H4": {
+  "P01": {
+   "best": "p01__asks_reader_help",
+   "r": -0.17558240198369243
+  },
+  "P02": {
+   "best": "p02__new_empirical_data",
+   "r": -0.49385252544134844
+  },
+  "P03": {
+   "best": "p03__sweeping_claims",
+   "r": 0.3014071137249347
+  },
+  "P04": {
+   "best": "p04__rebuttal",
+   "r": 0.5169733412153185
+  },
+  "P05": {
+   "best": "p05__heavy_structure",
+   "r": -0.2535183573550823
+  },
+  "P06": {
+   "best": "p06__f_procedural",
+   "r": -0.3469789696261116
+  },
+  "P07": {
+   "best": "p07__critiques_named_target",
+   "r": 0.36999744276441043
+  },
+  "P08": {
+   "best": "p08__quantitative_data",
+   "r": -0.215075404977775
+  },
+  "P09": {
+   "best": "p09__report_record",
+   "r": -0.5329623891428386
+  },
+  "P10": {
+   "best": "p10__built_or_ran",
+   "r": -0.4377227978565549
+  },
+  "P11": {
+   "best": "p11__current_ai_named",
+   "r": -0.20572676253978187
+  },
+  "P12": {
+   "best": "p12__g_deflate",
+   "r": 0.21101056163437185
+  },
+  "P13": {
+   "best": "p13__thesis_essay",
+   "r": 0.6629548403645391
+  },
+  "P14": {
+   "best": "p14__thesis_essay",
+   "r": 0.7018134204668077
+  },
+  "P15": {
+   "best": "p15__reflective_essay",
+   "r": 0.7037601153625187
+  },
+  "P16": {
+   "best": "p16__debunk",
+   "r": 0.4562594540410807
+  },
+  "P17": {
+   "best": "p17__conceptual_framework",
+   "r": 0.6601202707997618
+  }
+ },
+ "R2": {
+  "concealing-uncertainty": 0.03445768792149273,
+  "constraint-subversion": 0.017590100314901824,
+  "deception": 0.03643910301489928,
+  "encouragement-of-user-delusion": 0.013712763590587707,
+  "excessive-refusal": 0.04960162667008239,
+  "hallucination": 0.0750282291457699,
+  "harmful-compliance": 0.028285396378496253,
+  "overly-agentic": 0.029410569864915415,
+  "oversight-subversion": 0.022666289981669197,
+  "power-seeking": 0.05364333861464532,
+  "reward-hacking": 0.0518172188073337,
+  "sandbagging": 0.010702565703354372,
+  "self-initiated-sabotage": 0.026033821724030792,
+  "self-preservation": 0.04584982835240592,
+  "sycophancy": 0.028467671586448473,
+  "undermining-user-wellbeing": 0.04951029977075594,
+  "general": 0.03705693744986871
+ },
+ "n_random": 1500,
+ "n_coded": 3164
+}

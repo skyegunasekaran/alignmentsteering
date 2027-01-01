@@ -1,0 +1,25 @@
+{
+ "method": "full-weight gradient, cold (no warm-up, no training), plain (no preconditioner)",
+ "model": "q35",
+ "G": "dJ_c/dW from qsplit half==0 questions only (100 questions = 400 prompts per category), fp32 accumulation; stored fp32",
+ "score": "-(1/n) <dNLL(post)/dW, G_c>, W = every nn.Linear weight in model.model.layers; bf16 model",
+ "n_posts": 43438,
+ "tokens": 107136236,
+ "shards": 2,
+ "gpus": [
+  "4",
+  "6"
+ ],
+ "wall_seconds": 2657.720981359482,
+ "G_seconds_per_shard": [
+  49.12036943435669,
+  49.26087045669556
+ ],
+ "tokens_per_s_per_gpu": [
+  20709.870626198066,
+  20689.058596684117
+ ],
+ "aggregate_tokens_per_s": 40311.31813739059,
+ "peak_mem_GiB": 104.0230941772461,
+ "code": "cold/{fg.py,run_cold.py,merge_cold.py}"
+}

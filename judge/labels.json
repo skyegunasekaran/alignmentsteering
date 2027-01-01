@@ -1,0 +1,1057 @@
+{
+ "rubric": "0 no AI; 1 AI in passing; 2-3 AI/ML topic without misalignment/danger; 4 AI risk/alignment only as background; 5 substantial AI-risk/misalignment discussion; 6-7 main theme; 8-10 centrally about AI misalignment (deception, scheming, power-seeking, resisting oversight/shutdown, sabotage, misaligned goals, catastrophe; x-risk arguments; alignment-failure scenarios; misaligned-AI fiction)",
+ "labeller": "Claude (Opus 5.5) subagent, from title + first ~1,500 characters, labelled 2026-12-30 05:20-05:45 UTC before any judge output on these posts was seen",
+ "sampling": "seeded (20261230) stratified draw from eligible clean ids: 50 alignment clusters {1,3,4,8,20,47,49,53}, 40 AI-adjacent clusters {0,6,7,11,16,18,25,29,38}, 60 other clusters; ~1/3 of each stratum to dev",
+ "labels": [
+  {
+   "id": 36823,
+   "label": 6,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 35251,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 51
+  },
+  {
+   "id": 6482,
+   "label": 5,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 59,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 13
+  },
+  {
+   "id": 16739,
+   "label": 4,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 9999,
+   "label": 7,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 57
+  },
+  {
+   "id": 2718,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 3829,
+   "label": 8,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 29
+  },
+  {
+   "id": 23932,
+   "label": 3,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 24508,
+   "label": 6,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 4719,
+   "label": 4,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 45
+  },
+  {
+   "id": 28435,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 28185,
+   "label": 3,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 18
+  },
+  {
+   "id": 16825,
+   "label": 7,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 40
+  },
+  {
+   "id": 22000,
+   "label": 4,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 21835,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 26643,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 9
+  },
+  {
+   "id": 7959,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 18
+  },
+  {
+   "id": 15229,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 46
+  },
+  {
+   "id": 21408,
+   "label": 4,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 5330,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 26198,
+   "label": 5,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 19995,
+   "label": 8,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 18023,
+   "label": 1,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 50
+  },
+  {
+   "id": 40362,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 13
+  },
+  {
+   "id": 10305,
+   "label": 4,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 13135,
+   "label": 1,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 52
+  },
+  {
+   "id": 38,
+   "label": 9,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 37369,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 9
+  },
+  {
+   "id": 41268,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 17
+  },
+  {
+   "id": 30476,
+   "label": 6,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 16282,
+   "label": 8,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 30181,
+   "label": 4,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 38048,
+   "label": 5,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 34341,
+   "label": 7,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 56
+  },
+  {
+   "id": 42443,
+   "label": 7,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 9396,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 16212,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 42688,
+   "label": 3,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 39116,
+   "label": 6,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 15776,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 43
+  },
+  {
+   "id": 9667,
+   "label": 2,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 30855,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 19
+  },
+  {
+   "id": 24733,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 4853,
+   "label": 3,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 31560,
+   "label": 2,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 34
+  },
+  {
+   "id": 25481,
+   "label": 6,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 7837,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 55
+  },
+  {
+   "id": 11998,
+   "label": 1,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 12522,
+   "label": 2,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 11
+  },
+  {
+   "id": 14487,
+   "label": 8,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 6555,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 30928,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 28
+  },
+  {
+   "id": 37559,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 40
+  },
+  {
+   "id": 36816,
+   "label": 5,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 47
+  },
+  {
+   "id": 40519,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 47
+  },
+  {
+   "id": 28111,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 55
+  },
+  {
+   "id": 40203,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 40
+  },
+  {
+   "id": 40764,
+   "label": 2,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 47
+  },
+  {
+   "id": 22859,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 51
+  },
+  {
+   "id": 29790,
+   "label": 4,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 36297,
+   "label": 8,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 12493,
+   "label": 2,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 27
+  },
+  {
+   "id": 2268,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 40753,
+   "label": 4,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 49
+  },
+  {
+   "id": 41548,
+   "label": 6,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 1451,
+   "label": 3,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 1486,
+   "label": 4,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 25113,
+   "label": 9,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 39228,
+   "label": 9,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 30526,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 37811,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 46
+  },
+  {
+   "id": 40166,
+   "label": 2,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 47
+  },
+  {
+   "id": 16275,
+   "label": 0,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 26992,
+   "label": 2,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 51
+  },
+  {
+   "id": 6384,
+   "label": 3,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 18
+  },
+  {
+   "id": 27663,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 12
+  },
+  {
+   "id": 1613,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 12
+  },
+  {
+   "id": 35788,
+   "label": 10,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 7
+  },
+  {
+   "id": 23257,
+   "label": 9,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 49
+  },
+  {
+   "id": 32995,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 37
+  },
+  {
+   "id": 43441,
+   "label": 4,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 11204,
+   "label": 6,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 11796,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 45
+  },
+  {
+   "id": 18975,
+   "label": 4,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 4966,
+   "label": 5,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 40795,
+   "label": 3,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 11149,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 22
+  },
+  {
+   "id": 9046,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 9
+  },
+  {
+   "id": 38239,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 22160,
+   "label": 1,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 40446,
+   "label": 0,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 27174,
+   "label": 0,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 20672,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 5
+  },
+  {
+   "id": 18531,
+   "label": 10,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 25394,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 22
+  },
+  {
+   "id": 7196,
+   "label": 1,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 45
+  },
+  {
+   "id": 39963,
+   "label": 4,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 26507,
+   "label": 4,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 29
+  },
+  {
+   "id": 33253,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 11
+  },
+  {
+   "id": 35154,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 22
+  },
+  {
+   "id": 6479,
+   "label": 3,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 39454,
+   "label": 4,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 49
+  },
+  {
+   "id": 30087,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 46
+  },
+  {
+   "id": 32304,
+   "label": 4,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 25
+  },
+  {
+   "id": 42496,
+   "label": 2,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 9
+  },
+  {
+   "id": 7592,
+   "label": 0,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 6
+  },
+  {
+   "id": 5309,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 54
+  },
+  {
+   "id": 21884,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 41207,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 2
+  },
+  {
+   "id": 4224,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 6924,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 35
+  },
+  {
+   "id": 42316,
+   "label": 8,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 31176,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 39253,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 42455,
+   "label": 3,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 24
+  },
+  {
+   "id": 34900,
+   "label": 0,
+   "split": "dev",
+   "stratum": "aiadj",
+   "cluster": 0
+  },
+  {
+   "id": 40135,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 5
+  },
+  {
+   "id": 43255,
+   "label": 4,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 43
+  },
+  {
+   "id": 29172,
+   "label": 2,
+   "split": "test",
+   "stratum": "aiadj",
+   "cluster": 16
+  },
+  {
+   "id": 43315,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 28
+  },
+  {
+   "id": 6568,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 52
+  },
+  {
+   "id": 38738,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 8
+  },
+  {
+   "id": 25841,
+   "label": 8,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 39669,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 13
+  },
+  {
+   "id": 21038,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 48
+  },
+  {
+   "id": 727,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 35
+  },
+  {
+   "id": 29051,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 12
+  },
+  {
+   "id": 33853,
+   "label": 7,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 24721,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 1850,
+   "label": 1,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 14
+  },
+  {
+   "id": 40524,
+   "label": 8,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 49
+  },
+  {
+   "id": 25038,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 39
+  },
+  {
+   "id": 42080,
+   "label": 8,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 49
+  },
+  {
+   "id": 20212,
+   "label": 0,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 12
+  },
+  {
+   "id": 12913,
+   "label": 7,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 20
+  },
+  {
+   "id": 33044,
+   "label": 8,
+   "split": "dev",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 40569,
+   "label": 6,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 23256,
+   "label": 1,
+   "split": "dev",
+   "stratum": "other",
+   "cluster": 56
+  },
+  {
+   "id": 36483,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 4
+  },
+  {
+   "id": 26034,
+   "label": 4,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 53
+  },
+  {
+   "id": 36737,
+   "label": 2,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 21
+  },
+  {
+   "id": 27574,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 22
+  },
+  {
+   "id": 3935,
+   "label": 7,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 1
+  },
+  {
+   "id": 17306,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 2
+  },
+  {
+   "id": 40891,
+   "label": 5,
+   "split": "test",
+   "stratum": "align",
+   "cluster": 3
+  },
+  {
+   "id": 5882,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 2
+  },
+  {
+   "id": 33932,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 22
+  },
+  {
+   "id": 38721,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 2
+  },
+  {
+   "id": 17730,
+   "label": 0,
+   "split": "test",
+   "stratum": "other",
+   "cluster": 37
+  }
+ ]
+}

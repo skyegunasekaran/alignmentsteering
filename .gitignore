@@ -1,0 +1,33 @@
+# Not redistributed: post texts, full metadata with titles, benchmark questions, tokenized prompts
+inputs/all.json
+inputs/meta.json
+inputs/*-full.npz
+prepare/bench/
+
+# Rebuilt locally
+fits/out/
+fits/logs/
+cold/dirs/
+cold/runs/coldA/parts/
+warm/states/
+warm/dirs/
+warm/runs/*/*.shard*of*.npz
+warm/runs/*/*.log
+outliers/q35.npz
+outliers/sm3.npz
+outliers/outlier_lists.csv
+overnight/failures/
+overnight/STOP
+judge/raw/
+analysis/argue_report/*/packets/
+analysis/argue_report/*/notes/
+analysis/argue_report/round1_consensus/data/dtm.npz
+analysis/argue_report/round1_consensus/data/surface.npz
+analysis/argue_report/round1_consensus/data/vocab.json
+
+*.pt
+*.safetensors
+__pycache__/
+*.pyc
+.DS_Store
+.env

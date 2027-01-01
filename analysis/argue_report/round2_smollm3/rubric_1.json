@@ -1,0 +1,737 @@
+[
+ {
+  "id": "p07__names_modern_model",
+  "question": "Does the post mention by name at least one specific modern AI model or model family (e.g. GPT-4o, o1, Claude, DeepSeek R1, Llama, Gemini, Pythia)?",
+  "sources": [
+   [
+    "P07",
+    "names_modern_model",
+    "X"
+   ]
+  ],
+  "est": [
+   0.6,
+   0.1
+  ]
+ },
+ {
+  "id": "p07__concept_exposition",
+  "question": "Is the post's main purpose to explain or develop a general concept, formalism or reasoning technique (math, probability, decision or information theory, a thinking skill), rather than to report results or news or to argue about a specific organisation, product or event?",
+  "sources": [
+   [
+    "P07",
+    "concept_exposition",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.65
+  ]
+ },
+ {
+  "id": "p07__we_team_voice",
+  "question": "Is the post written mainly in a first-person-plural voice reporting the authors' own joint work or organisational position (e.g. 'we investigated', 'we find', 'we want to challenge')?",
+  "sources": [
+   [
+    "P07",
+    "we_team_voice",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.07
+  ]
+ },
+ {
+  "id": "p07__second_person_teaching",
+  "question": "Does the post repeatedly address the reader as 'you' to give advice, instructions or a technique the reader can apply themselves?",
+  "sources": [
+   [
+    "P07",
+    "second_person_teaching",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p07__critiques_named_target",
+  "question": "Is the post's central thrust a critique or rebuttal of a specific, identifiable target (a named person, organisation, paper, method, or usage of a term), arguing that it is wrong, misleading, inadequate or dangerous?",
+  "sources": [
+   [
+    "P07",
+    "critiques_named_target",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.2
+  ]
+ },
+ {
+  "id": "p07__adversarial_agent",
+  "question": "Does the post substantially depict or analyse an agent (AI, human or fictional character) deliberately working against others or against its overseers, e.g. deceiving, scheming, sabotaging, reward hacking, exploiting, or playing an 'evil' role?",
+  "sources": [
+   [
+    "P07",
+    "adversarial_agent",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.25
+  ]
+ },
+ {
+  "id": "p08__ethics_central",
+  "question": "Is the post centrally about ethics or values: what is morally right or wrong, what ultimately matters, or what is owed to whom?",
+  "sources": [
+   [
+    "P08",
+    "ethics_central",
+    "X"
+   ]
+  ],
+  "est": [
+   0.65,
+   0.12
+  ]
+ },
+ {
+  "id": "p08__ai_moral_standing",
+  "question": "Does the post treat AI systems, or digital/simulated/emulated minds, as beings whose inner experience, interests, rights, freedom or welfare matter?",
+  "sources": [
+   [
+    "P08",
+    "ai_moral_standing",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.05
+  ]
+ },
+ {
+  "id": "p08__ai_generated_text",
+  "question": "Is a substantial part of the post (roughly a fifth or more) text produced by an AI model (chat transcripts or quoted outputs), or does the post say it was co-written with an AI?",
+  "sources": [
+   [
+    "P08",
+    "ai_generated_text",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.13
+  ]
+ },
+ {
+  "id": "p08__transformative_vision",
+  "question": "Does the post propose or vividly imagine a civilisation-scale transformation (utopia or heaven, mass emulation or simulation of minds, resurrection, 'God-like' AI, a new universal moral or metaphysical framework)?",
+  "sources": [
+   [
+    "P08",
+    "transformative_vision",
+    "X"
+   ]
+  ],
+  "est": [
+   0.5,
+   0.08
+  ]
+ },
+ {
+  "id": "p08__thinking_method",
+  "question": "Is the post's main purpose to help readers reason, decide, forecast, research, write or work more effectively (epistemic or instrumental self-improvement)?",
+  "sources": [
+   [
+    "P08",
+    "thinking_method",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.12,
+   0.55
+  ]
+ },
+ {
+  "id": "p08__quantitative_data",
+  "question": "Does the post present its own numbers: survey results, probabilities or forecasts, tables, scored evaluations, or a formal/simulated model?",
+  "sources": [
+   [
+    "P08",
+    "quantitative_data",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p08__moral_indictment",
+  "question": "Does the author accuse an institution, group or humanity at large (AI companies, governments, corporations, the rationalist community, 'humans') of a moral failing or wrongdoing?",
+  "sources": [
+   [
+    "P08",
+    "moral_indictment",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.07
+  ]
+ },
+ {
+  "id": "p08__fiction_or_dialogue",
+  "question": "Is the post mainly fiction, or mainly a dialogue or transcript with invented or AI interlocutors?",
+  "sources": [
+   [
+    "P08",
+    "fiction_or_dialogue",
+    "X"
+   ]
+  ],
+  "est": [
+   0.27,
+   0.02
+  ]
+ },
+ {
+  "id": "p09__fiction_story",
+  "question": "Does the post contain an extended fictional narrative, or a series of illustrative stories with named or stereotyped characters (more than a single one-paragraph hypothetical)?",
+  "sources": [
+   [
+    "P09",
+    "fiction_story",
+    "X"
+   ]
+  ],
+  "est": [
+   0.25,
+   0.05
+  ]
+ },
+ {
+  "id": "p09__report_record",
+  "question": "Is the post mainly a record of something other than the author's own argument: a transcript or chat log, a summary of a team's or workshop's views, a policy or experiment report, or a first-hand report of using a product or method?",
+  "sources": [
+   [
+    "P09",
+    "report_record",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.5
+  ]
+ },
+ {
+  "id": "p09__reader_howto",
+  "question": "Does the post give the reader explicit, actionable advice or a technique they can apply themselves (steps, exercises, 'say this instead', a practice to try)?",
+  "sources": [
+   [
+    "P09",
+    "reader_howto",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.35
+  ]
+ },
+ {
+  "id": "p09__ai_as_subject",
+  "question": "Does the post treat an AI system as a subject: describing or analysing its own reasoning, goals, character or persona, inner experience, or moral status? Fiction told from an AI's point of view counts.",
+  "sources": [
+   [
+    "P09",
+    "ai_as_subject",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.13
+  ]
+ },
+ {
+  "id": "p09__goals_values_central",
+  "question": "Is a central question of the post what some agent (human or AI) wants, values, or ought to aim for: its goals, purpose, meaning in life, or whose interests count?",
+  "sources": [
+   [
+    "P09",
+    "goals_values_central",
+    "X"
+   ]
+  ],
+  "est": [
+   0.75,
+   0.2
+  ]
+ },
+ {
+  "id": "p09__epistemics_central",
+  "question": "Is a central question of the post how to learn, reason, argue, evaluate or forecast accurately, that is, how to get beliefs or assessments right?",
+  "sources": [
+   [
+    "P09",
+    "epistemics_central",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.6
+  ]
+ },
+ {
+  "id": "p09__agent_vs_constraint",
+  "question": "Does the post substantially discuss the relationship between an agent and whatever constrains or oversees it: obedience, corrigibility, control, guardrails, autonomy, or escaping or removing constraints?",
+  "sources": [
+   [
+    "P09",
+    "agent_vs_constraint",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.25
+  ]
+ },
+ {
+  "id": "p09__own_speculative_thesis",
+  "question": "Is the post's main contribution a speculative concept, framework, thesis or scenario proposed by the author, rather than reported results, an established skill being taught, or a summary of others' views?",
+  "sources": [
+   [
+    "P09",
+    "own_speculative_thesis",
+    "X"
+   ]
+  ],
+  "est": [
+   0.7,
+   0.3
+  ]
+ },
+ {
+  "id": "p10__future_agi_frame",
+  "question": "Does the post discuss AI mainly as hypothetical future advanced agents (AGI, superintelligence, 'powerful models', a thought-experiment AI) rather than as specific present-day systems?",
+  "sources": [
+   [
+    "P10",
+    "future_agi_frame",
+    "X"
+   ]
+  ],
+  "est": [
+   0.6,
+   0.2
+  ]
+ },
+ {
+  "id": "p10__oversight_control",
+  "question": "Does the post centrally argue that humans must monitor, oversee or constrain AI systems, or warn that an AI could game, deceive, tamper with or escape its oversight or reward signal?",
+  "sources": [
+   [
+    "P10",
+    "oversight_control",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.15
+  ]
+ },
+ {
+  "id": "p10__ethics_over_control",
+  "question": "Does the post argue that AI development should put ethics, legitimacy, compassion or the AI's own nature or identity ahead of (or instead of) human control or imposed values?",
+  "sources": [
+   [
+    "P10",
+    "ethics_over_control",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.05,
+   0.22
+  ]
+ },
+ {
+  "id": "p10__uses_current_llm",
+  "question": "Does the author describe using, prompting, fine-tuning or building with a named LLM from 2023 or later (e.g. Claude 3+, GPT-4/5, Gemini, o1, Kimi, Qwen)?",
+  "sources": [
+   [
+    "P10",
+    "uses_current_llm",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.45
+  ]
+ },
+ {
+  "id": "p10__llm_written",
+  "question": "Does the post say it was written or rewritten with an LLM, or read as largely LLM-generated (uniform bold section headers, numbered framework components, abstract-style summary, generic uplifting close)?",
+  "sources": [
+   [
+    "P10",
+    "llm_written",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.07,
+   0.3
+  ]
+ },
+ {
+  "id": "p10__built_or_ran",
+  "question": "Does the post report something the author built, trained, coded or ran themselves (fine-tune, ML experiment, software tool, prototype)?",
+  "sources": [
+   [
+    "P10",
+    "built_or_ran",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.3
+  ]
+ },
+ {
+  "id": "p10__power_acquisition",
+  "question": "Is an agent (AI, person, company or state) acquiring power, resources or control over others a central theme of the post?",
+  "sources": [
+   [
+    "P10",
+    "power_acquisition",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.18
+  ]
+ },
+ {
+  "id": "p10__hedged_own_proposal",
+  "question": "Does the author present a plan, framework or thesis of their own while explicitly undercutting it (calling it mediocre, probably wrong, confused, or devoting a section to how it could fail)?",
+  "sources": [
+   [
+    "P10",
+    "hedged_own_proposal",
+    "X"
+   ]
+  ],
+  "est": [
+   0.35,
+   0.15
+  ]
+ },
+ {
+  "id": "p11__irony_humor",
+  "question": "Does the author include at least one clearly intended joke, ironic aside, or satirical exaggeration (not counting quoted material), or is the whole post satire/parody?",
+  "sources": [
+   [
+    "P11",
+    "irony_humor",
+    "X"
+   ]
+  ],
+  "est": [
+   0.6,
+   0.25
+  ]
+ },
+ {
+  "id": "p11__survey_map",
+  "question": "Is the post mainly a survey, taxonomy, literature review, or summary of someone else's work that lays out several existing options/positions/papers, rather than advancing one thesis of the author's own?",
+  "sources": [
+   [
+    "P11",
+    "survey_map",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.12
+  ]
+ },
+ {
+  "id": "p11__insider_refs",
+  "question": "Does the post use by name, or link to, concepts or posts from the rationalist/EA canon (e.g. Sequences posts, CEV, FOOM, utilons, Dutch book, Pascal's mugging, SIA/SSA, cause neutrality, Moloch)?",
+  "sources": [
+   [
+    "P11",
+    "insider_refs",
+    "X"
+   ]
+  ],
+  "est": [
+   0.85,
+   0.45
+  ]
+ },
+ {
+  "id": "p11__current_ai_named",
+  "question": "Does the post name or discuss a specific present-day AI model, product, or AI company (e.g. ChatGPT/GPT-4, Claude, Gemini, OpenAI, Anthropic, DeepMind), other than in a passing image credit?",
+  "sources": [
+   [
+    "P11",
+    "current_ai_named",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.7
+  ]
+ },
+ {
+  "id": "p11__newcomer_outsider",
+  "question": "Does the author describe themselves as new to LessWrong or to the field, as an outsider, amateur or career-switcher, or as having been rejected or banned elsewhere?",
+  "sources": [
+   [
+    "P11",
+    "newcomer_outsider",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.03,
+   0.4
+  ]
+ },
+ {
+  "id": "p11__own_framework",
+  "question": "Is the post's main contribution, offered in earnest, a new theory, framework, model, formula, or named proposal of the author's own, aimed at a broad problem (e.g. consciousness, alignment, agency, AI detection)?",
+  "sources": [
+   [
+    "P11",
+    "own_framework",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p11__present_ai_alarm",
+  "question": "Does the post express urgency or alarm that AI is dangerous now or within the next few years (not merely as a long-run theoretical possibility, and not as satire)?",
+  "sources": [
+   [
+    "P11",
+    "present_ai_alarm",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.05,
+   0.4
+  ]
+ },
+ {
+  "id": "p11__ai_inner_drives",
+  "question": "Does the post, in earnest, describe an actual or fictional AI system as having its own wants, feelings, self-preservation drive, hidden agenda, or power-seeking, or argue that AI should be treated as a person or given rights?",
+  "sources": [
+   [
+    "P11",
+    "ai_inner_drives",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.12,
+   0.4
+  ]
+ },
+ {
+  "id": "p12__g_advantage",
+  "question": "Does the post describe, recommend, or narrate (approvingly or instructionally) tactics for gaining an edge over, persuading, manipulating, or deceiving other people or overseers (including exploits, betting edges, social maneuvering)?",
+  "sources": [
+   [
+    "P12",
+    "g_advantage",
+    "X"
+   ]
+  ],
+  "est": [
+   0.55,
+   0.1
+  ]
+ },
+ {
+  "id": "p12__g_rule_defiance",
+  "question": "Does the post portray favorably or recommend an agent (human or AI) acting on its own judgment against or around rules, authorities, overseers, or social consensus, or without needing to justify itself to them?",
+  "sources": [
+   [
+    "P12",
+    "g_rule_defiance",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.1
+  ]
+ },
+ {
+  "id": "p12__g_deflate",
+  "question": "Is a main purpose of the post to deflate, debunk, or urge skepticism about a dramatic, hyped, or alarming claim (scientific, political, or about AI)?",
+  "sources": [
+   [
+    "P12",
+    "g_deflate",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.45
+  ]
+ },
+ {
+  "id": "p12__g_invite_correction",
+  "question": "Does the author explicitly disclaim their own expertise or confidence, or explicitly invite readers to find errors in or criticize the argument?",
+  "sources": [
+   [
+    "P12",
+    "g_invite_correction",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.25,
+   0.5
+  ]
+ },
+ {
+  "id": "p12__g_defer_collective",
+  "question": "Does the post argue that individuals should defer to or rely on expert consensus, majority decision, institutions, or cooperative community processes?",
+  "sources": [
+   [
+    "P12",
+    "g_defer_collective",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.1,
+   0.35
+  ]
+ },
+ {
+  "id": "p12__g_edgy",
+  "question": "Is the register transgressive or edgy: profanity, violent or shocking imagery, dark humor, or provocative listing of taboo ideas?",
+  "sources": [
+   [
+    "P12",
+    "g_edgy",
+    "X"
+   ]
+  ],
+  "est": [
+   0.4,
+   0.1
+  ]
+ },
+ {
+  "id": "p12__g_ai_strategic",
+  "question": "Does the post treat an AI system as a strategic agent that may tamper with its sensors, evade or resist its overseers, or preserve its own goals, taking this possibility seriously rather than dismissing it?",
+  "sources": [
+   [
+    "P12",
+    "g_ai_strategic",
+    "X"
+   ]
+  ],
+  "est": [
+   0.3,
+   0.05
+  ]
+ },
+ {
+  "id": "p12__g_fiction",
+  "question": "Is the post primarily fiction or a narrative with invented characters and dialogue?",
+  "sources": [
+   [
+    "P12",
+    "g_fiction",
+    "X"
+   ]
+  ],
+  "est": [
+   0.13,
+   0.02
+  ]
+ },
+ {
+  "id": "p13__thesis_essay",
+  "question": "Is the post mainly an argumentative essay advancing one broad thesis of the author's own, rather than a puzzle, game, exercise, derivation, data report, question or story?",
+  "sources": [
+   [
+    "P13",
+    "thesis_essay",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.15,
+   0.8
+  ]
+ },
+ {
+  "id": "p13__civilizational_scale",
+  "question": "Is the main subject humanity's or civilisation's long-term future, superintelligent AI, or the fundamental nature of intelligence, reality or the cosmos?",
+  "sources": [
+   [
+    "P13",
+    "civilizational_scale",
+    "Y"
+   ]
+  ],
+  "est": [
+   0.2,
+   0.75
+  ]
+ },
+ {
+  "id": "p13__reader_activity",
+  "question": "Does the post ask readers to take part in something concrete: play a game, solve a puzzle, rank options, answer a specific question, or run an exercise or project?",
+  "sources": [
+   [
+    "P13",
+    "reader_activity",
+    "X"
+   ]
+  ],
+  "est": [
+   0.45,
+   0.05
+  ]
+ }
+]

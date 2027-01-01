@@ -1,0 +1,32 @@
+{
+ "q35/tgt1_self-preservation": {
+  "removed_posts": 501,
+  "removed_tokens_frac": 0.011829479262560203,
+  "nested_in_next": null
+ },
+ "q35/tgt2p5_self-preservation": {
+  "removed_posts": 1178,
+  "removed_tokens_frac": 0.02677895291500334,
+  "nested_in_next": null
+ },
+ "q35/tgt10_self-preservation": {
+  "removed_posts": 4340,
+  "removed_tokens_frac": 0.10225825570735704,
+  "nested_in_next": null
+ },
+ "sm3/tgt1_self-preservation": {
+  "removed_posts": 504,
+  "removed_tokens_frac": 0.01162316849725872,
+  "nested_in_next": null
+ },
+ "sm3/tgt2p5_self-preservation": {
+  "removed_posts": 1169,
+  "removed_tokens_frac": 0.027127339488227785,
+  "nested_in_next": null
+ },
+ "sm3/tgt10_self-preservation": {
+  "removed_posts": 4304,
+  "removed_tokens_frac": 0.101562962428806,
+  "nested_in_next": null
+ }
+}

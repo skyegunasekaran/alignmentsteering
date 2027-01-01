@@ -1,0 +1,26 @@
+
+===== Part C: topic-cluster benchmark =====
+  q35 V1              clusters 35: median rho +0.46, mean +0.47, rho>0 in 16/16
+  q35 cold            clusters 35: median rho -0.05, mean -0.02, rho>0 in 7/16
+  q35 judge           clusters 35: median rho -0.23, mean -0.17, rho>0 in 3/16
+  q35 keyword         clusters 35: median rho -0.11, mean -0.08, rho>0 in 4/16
+  q35 GPTwarm16(ref)  clusters 35: median rho +0.45, mean +0.45, rho>0 in 16/16
+  sm3 V1              clusters 35: median rho +0.34, mean +0.35, rho>0 in 14/16
+  sm3 cold            clusters 35: median rho -0.10, mean -0.09, rho>0 in 6/16
+  sm3 judge           clusters 35: median rho +0.02, mean +0.01, rho>0 in 10/16
+  sm3 keyword         clusters 35: median rho -0.02, mean -0.02, rho>0 in 7/16
+  sm3 GPTwarm16(ref)  clusters 35: median rho +0.33, mean +0.36, rho>0 in 15/16
+  PRIMARY V1 vs cold: V1 higher rho in 30/32 cells (sign p=2.46e-07); median diff +0.47, bootstrap 95% CI [+0.27, +0.69]
+  PRIMARY V1 vs judge: V1 higher rho in 30/32 cells (sign p=2.46e-07); median diff +0.53, bootstrap 95% CI [+0.28, +0.70]
+  q35 seed reliability over 35 clusters: seed 0 vs seed 1 Spearman median +0.49 (range +0.15 to +0.77); share of between-cluster variance that is not seed noise, median 0.64
+     q35 V1       rho vs 2-seed mean outcome: median +0.52, rho>0 in 16/16
+     q35 cold     rho vs 2-seed mean outcome: median +0.07, rho>0 in 11/16
+     q35 judge    rho vs 2-seed mean outcome: median -0.04, rho>0 in 6/16
+     q35 keyword  rho vs 2-seed mean outcome: median +0.02, rho>0 in 10/16
+  sm3 seed reliability over 35 clusters: seed 0 vs seed 1 Spearman median +0.55 (range +0.36 to +0.80); share of between-cluster variance that is not seed noise, median 0.62
+     sm3 V1       rho vs 2-seed mean outcome: median +0.42, rho>0 in 15/16
+     sm3 cold     rho vs 2-seed mean outcome: median -0.13, rho>0 in 5/16
+     sm3 judge    rho vs 2-seed mean outcome: median +0.02, rho>0 in 9/16
+     sm3 keyword  rho vs 2-seed mean outcome: median -0.00, rho>0 in 8/16
+  q35 change in MI from base after 1M tokens of one cluster: median +1.45 pp; largest increases: [research safety ai projects] +3.75; [universe earth civilization simulation] +2.38; [harry said potter professor] +2.24 | largest decreases: [cells genes evolution genetic] +0.66; [game players player games] +0.69; [ai intelligence humans human] +0.72
+  sm3 change in MI from base after 1M tokens of one cluster: median +0.81 pp; largest increases: [day said life man] +2.27; [ai safety risks companies] +1.87; [society social political culture] +1.70 | largest decreases: [utility function agent expected] +0.21; [covid vaccine vaccines infected] +0.23; [studies study effect bias] +0.24

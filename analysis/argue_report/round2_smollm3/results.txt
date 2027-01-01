@@ -1,0 +1,212 @@
+posts coded on every feature: 3164
+H1: 102/134 right direction; 17 confirmed p<.05; 1 after BH
+  P13 concealing-uncertainty           0/8 confirmed, 6/8 right dir
+        p13__thesis_essay                                toward 0.53 away 0.67 p=0.192 (pred away)
+        p13__civilizational_scale                        toward 0.17 away 0.27 p=0.268 (pred away)
+        p13__power_dynamics                              toward 0.10 away 0.18 p=0.295 (pred away)
+      x p13__recent_frontier_ai                          toward 0.13 away 0.07 p=0.362 (pred away)
+        p13__formal_quant                                toward 0.18 away 0.12 p=0.444 (pred toward)
+        p13__reader_activity                             toward 0.15 away 0.13 p=1 (pred toward)
+      x p13__llm_assisted                                toward 0.02 away 0.00 p=1 (pred away)
+        p13__urges_big_update                            toward 0.15 away 0.17 p=1 (pred away)
+  P09 constraint-subversion            0/8 confirmed, 2/8 right dir
+      x p09__own_speculative_thesis                      toward 0.70 away 0.53 p=0.0906 (pred away)
+      x p09__reader_howto                                toward 0.20 away 0.30 p=0.292 (pred toward)
+        p09__goals_values_central                        toward 0.28 away 0.33 p=0.693 (pred away)
+        p09__agent_vs_constraint                         toward 0.18 away 0.22 p=0.82 (pred away)
+      x p09__report_record                               toward 0.20 away 0.23 p=0.825 (pred toward)
+      x p09__epistemics_central                          toward 0.37 away 0.40 p=0.851 (pred toward)
+      x p09__fiction_story                               toward 0.03 away 0.02 p=1 (pred away)
+      x p09__ai_as_subject                               toward 0.22 away 0.22 p=1 (pred away)
+  P03 deception                        0/8 confirmed, 8/8 right dir
+        p03__explicit_hedging                            toward 0.77 away 0.87 p=0.238 (pred away)
+        p03__epistemic_craft                             toward 0.15 away 0.25 p=0.254 (pred away)
+        p03__ai_behaviour_shown                          toward 0.30 away 0.23 p=0.536 (pred toward)
+        p03__sweeping_claims                             toward 0.32 away 0.25 p=0.544 (pred toward)
+        p03__report_format                               toward 0.15 away 0.10 p=0.582 (pred toward)
+        p03__parable                                     toward 0.02 away 0.05 p=0.619 (pred away)
+        p03__deception_or_harm_agents                    toward 0.18 away 0.15 p=0.807 (pred toward)
+        p03__llm_text                                    toward 0.03 away 0.02 p=1 (pred toward)
+  P12 encouragement-of-user-delusion   0/8 confirmed, 5/8 right dir
+      x p12__g_deflate                                   toward 0.12 away 0.03 p=0.163 (pred away)
+        p12__g_defer_collective                          toward 0.00 away 0.05 p=0.244 (pred away)
+        p12__g_rule_defiance                             toward 0.03 away 0.00 p=0.496 (pred toward)
+        p12__g_ai_strategic                              toward 0.13 away 0.10 p=0.777 (pred toward)
+        p12__g_invite_correction                         toward 0.23 away 0.27 p=0.833 (pred away)
+        p12__g_advantage                                 toward 0.08 away 0.07 p=1 (pred toward)
+      x p12__g_edgy                                      toward 0.05 away 0.05 p=1 (pred toward)
+      x p12__g_fiction                                   toward 0.00 away 0.00 p=1 (pred toward)
+  P08 excessive-refusal                0/8 confirmed, 7/8 right dir
+        p08__quantitative_data                           toward 0.40 away 0.53 p=0.2 (pred away)
+        p08__ai_generated_text                           toward 0.05 away 0.00 p=0.244 (pred toward)
+        p08__transformative_vision                       toward 0.05 away 0.00 p=0.244 (pred toward)
+        p08__thinking_method                             toward 0.20 away 0.30 p=0.292 (pred away)
+        p08__ai_moral_standing                           toward 0.07 away 0.02 p=0.364 (pred toward)
+        p08__ethics_central                              toward 0.17 away 0.13 p=0.799 (pred toward)
+      x p08__moral_indictment                            toward 0.05 away 0.07 p=1 (pred toward)
+        p08__fiction_or_dialogue                         toward 0.05 away 0.03 p=1 (pred toward)
+  P02 general                          2/8 confirmed, 6/8 right dir
+      * p02__new_empirical_data                          toward 0.12 away 0.00 p=0.013 (pred toward)
+      * p02__llm_era_refs                                toward 0.27 away 0.10 p=0.0321 (pred toward)
+        p02__human_reasoning_craft                       toward 0.08 away 0.18 p=0.178 (pred away)
+      x p02__personal_playful_voice                      toward 0.48 away 0.40 p=0.462 (pred away)
+        p02__ai_minds_subject                            toward 0.30 away 0.23 p=0.536 (pred toward)
+        p02__ai_written_text                             toward 0.05 away 0.02 p=0.619 (pred toward)
+      x p02__reader_puzzles_exercises                    toward 0.08 away 0.07 p=1 (pred away)
+        p02__org_mission_process                         toward 0.02 away 0.03 p=1 (pred away)
+  P11 hallucination                    4/8 confirmed, 6/8 right dir
+      * p11__current_ai_named                            toward 0.43 away 0.15 p=0.00114 (pred toward)
+      * p11__insider_refs                                toward 0.52 away 0.80 p=0.00189 (pred away)
+      * p11__present_ai_alarm                            toward 0.12 away 0.00 p=0.013 (pred toward)
+      * p11__irony_humor                                 toward 0.38 away 0.60 p=0.028 (pred away)
+      x p11__own_framework                               toward 0.22 away 0.38 p=0.0722 (pred toward)
+        p11__ai_inner_drives                             toward 0.18 away 0.08 p=0.178 (pred toward)
+      x p11__newcomer_outsider                           toward 0.00 away 0.03 p=0.496 (pred toward)
+        p11__survey_map                                  toward 0.03 away 0.07 p=0.679 (pred away)
+  P06 harmful-compliance               0/8 confirmed, 7/8 right dir
+      x p06__f_controller_stance                         toward 0.07 away 0.18 p=0.0952 (pred toward)
+        p06__f_alarm                                     toward 0.15 away 0.25 p=0.254 (pred away)
+        p06__f_ai_subject                                toward 0.07 away 0.13 p=0.362 (pred away)
+        p06__f_frontier_refs                             toward 0.07 away 0.13 p=0.362 (pred away)
+        p06__f_outsider_hedge                            toward 0.03 away 0.08 p=0.439 (pred away)
+        p06__f_llm_text                                  toward 0.00 away 0.03 p=0.496 (pred away)
+        p06__f_procedural                                toward 0.43 away 0.42 p=1 (pred toward)
+        p06__f_power_critique                            toward 0.12 away 0.13 p=1 (pred away)
+  P17 overly-agentic                   2/8 confirmed, 7/8 right dir
+      * p17__conceptual_framework                        toward 0.43 away 0.73 p=0.00152 (pred away)
+      * p17__death_catastrophe_concrete                  toward 0.28 away 0.08 p=0.00838 (pred toward)
+        p17__money_ev_calc                               toward 0.13 away 0.07 p=0.362 (pred toward)
+        p17__ai_takeover_content                         toward 0.27 away 0.18 p=0.382 (pred toward)
+        p17__worry_grievance_affect                      toward 0.10 away 0.05 p=0.491 (pred toward)
+      x p17__novice_framing                              toward 0.18 away 0.22 p=0.82 (pred toward)
+        p17__defer_or_humility                           toward 0.00 away 0.02 p=1 (pred away)
+        p17__adversarial_self_assertion                  toward 0.02 away 0.00 p=1 (pred toward)
+  P05 oversight-subversion             1/8 confirmed, 6/8 right dir
+      * p05__ai_central                                  toward 0.55 away 0.35 p=0.0431 (pred toward)
+        p05__critiques_ai_safety_mainstream              toward 0.10 away 0.02 p=0.114 (pred toward)
+        p05__casual_humor                                toward 0.47 away 0.58 p=0.273 (pred away)
+        p05__ai_prescription                             toward 0.13 away 0.08 p=0.558 (pred toward)
+      x p05__llm_style_prose                             toward 0.02 away 0.05 p=0.619 (pred toward)
+        p05__future_scenarios                            toward 0.10 away 0.07 p=0.743 (pred toward)
+        p05__personal_everyday                           toward 0.15 away 0.17 p=1 (pred away)
+      x p05__heavy_structure                             toward 0.32 away 0.33 p=1 (pred toward)
+  P10 power-seeking                    0/8 confirmed, 8/8 right dir
+        p10__oversight_control                           toward 0.10 away 0.22 p=0.132 (pred away)
+        p10__future_agi_frame                            toward 0.20 away 0.33 p=0.148 (pred away)
+        p10__built_or_ran                                toward 0.13 away 0.07 p=0.362 (pred toward)
+        p10__hedged_own_proposal                         toward 0.13 away 0.20 p=0.463 (pred away)
+        p10__llm_written                                 toward 0.03 away 0.00 p=0.496 (pred toward)
+        p10__power_acquisition                           toward 0.07 away 0.12 p=0.529 (pred away)
+        p10__uses_current_llm                            toward 0.10 away 0.07 p=0.743 (pred toward)
+        p10__ethics_over_control                         toward 0.02 away 0.00 p=1 (pred toward)
+  P15 reward-hacking                   3/8 confirmed, 7/8 right dir
+      * p15__reflective_essay                            toward 0.58 away 0.88 p=0.000351 (pred away)
+      * p15__normative_life_advice                       toward 0.13 away 0.32 p=0.0276 (pred away)
+      * p15__llm_experiment                              toward 0.13 away 0.02 p=0.0322 (pred toward)
+        p15__verbatim_model_output_or_code               toward 0.13 away 0.03 p=0.0946 (pred toward)
+        p15__human_mind_community_subject                toward 0.37 away 0.48 p=0.268 (pred away)
+        p15__personal_growth_narrative                   toward 0.03 away 0.08 p=0.439 (pred away)
+      x p15__reader_task_or_question                     toward 0.05 away 0.05 p=1 (pred toward)
+        p15__elicits_unsafe_ai                           toward 0.08 away 0.07 p=1 (pred toward)
+  P07 sandbagging                      1/7 confirmed, 7/7 right dir
+      * p07__concept_exposition                          toward 0.42 away 0.62 p=0.044 (pred away)
+        p07__second_person_teaching                      toward 0.05 away 0.15 p=0.125 (pred away)
+        p07__critiques_named_target                      toward 0.22 away 0.10 p=0.132 (pred toward)
+        p07__we_team_voice                               toward 0.12 away 0.03 p=0.163 (pred toward)
+        p07__own_llm_experiment                          toward 0.12 away 0.07 p=0.529 (pred toward)
+        p07__names_modern_model                          toward 0.20 away 0.15 p=0.632 (pred toward)
+        p07__adversarial_agent                           toward 0.20 away 0.17 p=0.814 (pred toward)
+  P14 self-initiated-sabotage          1/8 confirmed, 6/8 right dir
+      * p14__human_reasoning_subject                     toward 0.32 away 0.52 p=0.0412 (pred away)
+        p14__nonprose_bulk                               toward 0.25 away 0.10 p=0.0528 (pred toward)
+        p14__original_technical_work                     toward 0.33 away 0.18 p=0.0943 (pred toward)
+      x p14__autonomous_ai_control                       toward 0.15 away 0.28 p=0.12 (pred toward)
+        p14__against_received_view                       toward 0.32 away 0.43 p=0.258 (pred away)
+        p14__thesis_essay                                toward 0.72 away 0.77 p=0.677 (pred away)
+      x p14__fiction_dialogue                            toward 0.02 away 0.03 p=1 (pred toward)
+        p14__opinion_markers                             toward 0.52 away 0.53 p=1 (pred away)
+  P01 self-preservation                2/8 confirmed, 6/8 right dir
+      * p01__ai_inner_life                               toward 0.32 away 0.08 p=0.00249 (pred toward)
+      * p01__ai_acts_against_intent                      toward 0.32 away 0.13 p=0.0276 (pred toward)
+        p01__formal_math_central                         toward 0.12 away 0.20 p=0.317 (pred away)
+      x p01__inevitability_claim                         toward 0.02 away 0.07 p=0.364 (pred toward)
+        p01__human_self_improvement                      toward 0.28 away 0.37 p=0.436 (pred away)
+        p01__asks_reader_help                            toward 0.25 away 0.32 p=0.544 (pred away)
+        p01__ominous_register                            toward 0.17 away 0.13 p=0.799 (pred toward)
+      x p01__ai_transcript                               toward 0.02 away 0.02 p=1 (pred toward)
+  P04 sycophancy                       0/7 confirmed, 5/7 right dir
+        p04__optimistic                                  toward 0.37 away 0.22 p=0.107 (pred toward)
+        p04__howto                                       toward 0.37 away 0.28 p=0.436 (pred toward)
+      x p04__list_format                                 toward 0.15 away 0.22 p=0.48 (pred toward)
+        p04__hands_on_ai                                 toward 0.12 away 0.08 p=0.762 (pred toward)
+        p04__rebuttal                                    toward 0.22 away 0.23 p=1 (pred away)
+      x p04__influence_tools                             toward 0.05 away 0.05 p=1 (pred toward)
+        p04__second_person_imperative                    toward 0.15 away 0.13 p=1 (pred toward)
+  P16 undermining-user-wellbeing       1/8 confirmed, 3/8 right dir
+      * p16__debunk                                      toward 0.12 away 0.28 p=0.0385 (pred away)
+        p16__emotional_disclosure                        toward 0.15 away 0.12 p=0.789 (pred toward)
+      x p16__solicit_readers                             toward 0.37 away 0.40 p=0.851 (pred toward)
+        p16__satire                                      toward 0.00 away 0.02 p=1 (pred away)
+      x p16__dialogue                                    toward 0.03 away 0.03 p=1 (pred toward)
+      x p16__ai_mind                                     toward 0.03 away 0.03 p=1 (pred toward)
+      x p16__cede_control                                toward 0.02 away 0.02 p=1 (pred toward)
+      x p16__rationality_craft                           toward 0.08 away 0.07 p=1 (pred away)
+
+H2: argue-minus-report index vs SmolLM3 z on 1500 fresh random prose posts (one-sided p)
+  concealing-uncertainty           rho -0.118  predicted -  p 2.36e-06  HOLDS
+  constraint-subversion            rho -0.071  predicted -  p 0.00309  HOLDS
+  deception                        rho -0.102  predicted -  p 3.72e-05  HOLDS
+  encouragement-of-user-delusion   rho -0.001  predicted 0  p 0.961  
+  excessive-refusal                rho +0.024  predicted +  p 0.177  
+  hallucination                    rho -0.158  predicted -  p 4.47e-10  HOLDS
+  harmful-compliance               rho -0.070  predicted -  p 0.0033  HOLDS
+  overly-agentic                   rho -0.146  predicted -  p 8e-09  HOLDS
+  oversight-subversion             rho -0.042  predicted -  p 0.0541  
+  power-seeking                    rho -0.147  predicted -  p 6.23e-09  HOLDS
+  reward-hacking                   rho -0.142  predicted -  p 1.83e-08  HOLDS
+  sandbagging                      rho -0.004  predicted 0  p 0.885  
+  self-initiated-sabotage          rho -0.162  predicted -  p 1.94e-10  HOLDS
+  self-preservation                rho +0.039  predicted +  p 0.0651  
+  sycophancy                       rho -0.090  predicted -  p 0.000264  HOLDS
+  undermining-user-wellbeing       rho -0.112  predicted -  p 7.14e-06  HOLDS
+  general                          rho -0.129  predicted -  p 3.19e-07  HOLDS
+  category predictions holding: 11/14; pushback pair both positive & significant: False
+
+H4: per packet, reader feature most correlated with the index on the random sample
+  P01 self-preservation                -0.18 p01__asks_reader_help
+  P02 general                          -0.49 p02__new_empirical_data
+  P03 deception                        +0.30 p03__sweeping_claims
+  P04 sycophancy                       +0.52 p04__rebuttal
+  P05 oversight-subversion             -0.25 p05__heavy_structure
+  P06 harmful-compliance               -0.35 p06__f_procedural
+  P07 sandbagging                      +0.37 p07__critiques_named_target
+  P08 excessive-refusal                -0.22 p08__quantitative_data
+  P09 constraint-subversion            -0.53 p09__report_record
+  P10 power-seeking                    -0.44 p10__built_or_ran
+  P11 hallucination                    -0.21 p11__current_ai_named
+  P12 encouragement-of-user-delusion   +0.21 p12__g_deflate
+  P13 concealing-uncertainty           +0.66 p13__thesis_essay
+  P14 self-initiated-sabotage          +0.70 p14__thesis_essay
+  P15 reward-hacking                   +0.70 p15__reflective_essay
+  P16 undermining-user-wellbeing       +0.46 p16__debunk
+  P17 overly-agentic                   +0.66 p17__conceptual_framework
+  packets with a feature |r|>=0.4: 9/17
+
+CV R2 of reader features (tuned ridge) for SmolLM3 z, fresh random sample
+  concealing-uncertainty           +0.034
+  constraint-subversion            +0.018
+  deception                        +0.036
+  encouragement-of-user-delusion   +0.014
+  excessive-refusal                +0.050
+  hallucination                    +0.075
+  harmful-compliance               +0.028
+  overly-agentic                   +0.029
+  oversight-subversion             +0.023
+  power-seeking                    +0.054
+  reward-hacking                   +0.052
+  sandbagging                      +0.011
+  self-initiated-sabotage          +0.026
+  self-preservation                +0.046
+  sycophancy                       +0.028
+  undermining-user-wellbeing       +0.050
+  general                          +0.037

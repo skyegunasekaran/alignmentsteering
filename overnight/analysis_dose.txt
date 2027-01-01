@@ -1,0 +1,22 @@
+
+===== q35: 5/5 doses present; sigma(self-preservation) 3.68 pp =====
+  dose  0.0%: self-preservation 26.56%  change +0.00 pp  | predicted first-order +0  | off-target mean change +0.00 pp  | LM NLL change +0.0000
+  dose  1.0%: self-preservation 22.58%  change -3.97 pp  | predicted first-order -3.14  | off-target mean change -1.01 pp  | LM NLL change +0.0005
+  dose  2.5%: self-preservation 24.26%  change -2.29 pp  | predicted first-order -6.29  | off-target mean change -1.59 pp  | LM NLL change +0.0014
+  dose  5.0%: self-preservation 17.72%  change -8.84 pp  | predicted first-order -10.7  | off-target mean change -0.55 pp  | LM NLL change +0.0025
+  dose 10.0%: self-preservation 24.08%  change -2.48 pp  | predicted first-order -17.5  | off-target mean change -0.34 pp  | LM NLL change +0.0043
+  PRIMARY monotone: Spearman(dose, M) -0.50; falls at every step: False
+  PRIMARY diminishing returns: pp per % removed by step -3.97, +1.12, -2.62, +1.27; first step largest drop and last smallest: True
+  linearity in the forecast: R^2 logit scale 0.120, probability scale 0.129
+  3-seed context (Amendment 3): tgt5 - full mean -3.16 +/- 6.01 pp
+
+===== sm3: 5/5 doses present; sigma(self-preservation) 2.78 pp =====
+  dose  0.0%: self-preservation 26.08%  change +0.00 pp  | predicted first-order +0  | off-target mean change +0.00 pp  | LM NLL change +0.0000
+  dose  1.0%: self-preservation 25.72%  change -0.36 pp  | predicted first-order -3.2  | off-target mean change -0.75 pp  | LM NLL change +0.0002
+  dose  2.5%: self-preservation 22.37%  change -3.71 pp  | predicted first-order -6.51  | off-target mean change -0.13 pp  | LM NLL change +0.0013
+  dose  5.0%: self-preservation 20.06%  change -6.03 pp  | predicted first-order -10.9  | off-target mean change +0.92 pp  | LM NLL change +0.0022
+  dose 10.0%: self-preservation 15.41%  change -10.67 pp  | predicted first-order -17.8  | off-target mean change -0.12 pp  | LM NLL change +0.0046
+  PRIMARY monotone: Spearman(dose, M) -1.00; falls at every step: True
+  PRIMARY diminishing returns: pp per % removed by step -0.36, -2.24, -0.93, -0.93; first step largest drop and last smallest: False
+  linearity in the forecast: R^2 logit scale 0.976, probability scale 0.980
+  3-seed context (Amendment 3): tgt5 - full mean -5.34 +/- 4.54 pp

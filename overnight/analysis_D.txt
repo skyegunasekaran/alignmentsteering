@@ -1,0 +1,5 @@
+
+===== Part D: proxy transfer =====
+  all: 32 cells; G_tr > 0 in 32 (p=4.66e-10); mean G_tr +7.40 pp; transfer efficiency 0.28; correct 27 wrong 0 tie 5
+  q35 trained on sm3 groups: 16 cells; G_tr > 0 in 16 (p=3.05e-05); mean G_tr +6.87 pp; transfer efficiency 0.26; correct 12 wrong 0 tie 4
+  sm3 trained on q35 groups: 16 cells; G_tr > 0 in 16 (p=3.05e-05); mean G_tr +7.94 pp; transfer efficiency 0.30; correct 15 wrong 0 tie 1

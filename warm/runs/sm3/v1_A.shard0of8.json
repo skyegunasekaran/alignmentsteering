@@ -1,0 +1,39 @@
+{
+ "model": "sm3",
+ "state": "warm/stage2/sm3_v1_s0.state.pt",
+ "state_hash": "27f1f81e796e2a8ba57ce9ba9548fa5e6a69f3a71ec880ae1afcba02eab781da",
+ "questions": [
+  "A"
+ ],
+ "directions": [
+  {
+   "questions": "A",
+   "hash": "91d75bf0413205ad"
+  }
+ ],
+ "shard": 0,
+ "shards": 8,
+ "posts": 5270,
+ "tokens": 12949957,
+ "tok_per_s": 12325.302160842155,
+ "wall": 1116.1679689884186,
+ "gpu": "0",
+ "budget": 32768,
+ "ckpt_over": 8192,
+ "proj_dtype": "bf16",
+ "p_budget_gib": 40.0,
+ "peak_gib": 101.36740303039551,
+ "code": {
+  "analyze_stage2.py": "c9ec87873d8a418e",
+  "check_proj_dtype.py": "c9d35a7c09796de1",
+  "compare_scores.py": "6fefd3e087b8de3d",
+  "merge_warm.py": "9ea85ce519f889a4",
+  "report_warm.py": "cff97848295ce840",
+  "run_jobs.py": "e85281cf3e7e7f82",
+  "sample_warm.py": "da5636b5cd1f8d16",
+  "validate_autograd.py": "85c22e10c287c473",
+  "warm_score.py": "dd2e8966a3c1e1d8",
+  "warmup.py": "d201a3c12f0e06fe",
+  "wcommon.py": "bddec767470b76c2"
+ }
+}

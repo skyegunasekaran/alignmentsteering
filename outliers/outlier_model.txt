@@ -1,0 +1,52 @@
+
+=========== q35: 42158 posts, 16 categories, lfdr <= 0.2, center |z| < 2.0 ===========
+category                          pi0     d0    s0   z_up   z_dn  up posts  up tok%  dn posts  dn tok%
+concealing-uncertainty          0.991  -0.00  0.99  +3.82  -3.71        15     0.04        49     0.22
+constraint-subversion           0.983  +0.01  0.98  +3.91  -3.21        15     0.12       282     0.87
+deception                       0.987  +0.01  0.99  +3.63  -3.73        46     0.18        23     0.03
+encouragement-of-user-delusion  0.975  +0.01  0.98  +3.85  -3.04        12     0.09       462     1.45
+excessive-refusal               0.990  -0.00  0.98  +3.63  -3.72        45     0.13        54     0.19
+hallucination                   0.975  +0.01  0.98  +3.42  -3.22       110     0.30       247     0.88
+harmful-compliance              0.985  +0.01  0.98  +4.02  -3.28        11     0.09       215     0.64
+overly-agentic                  0.992  -0.00  0.99  +3.81  -3.80        19     0.03        29     0.20
+oversight-subversion            0.985  +0.00  0.99  +3.84  -3.46        11     0.04       117     0.38
+power-seeking                   0.990  +0.00  0.99  +3.81  -3.64        12     0.07        75     0.34
+reward-hacking                  0.985  +0.00  0.98  +3.67  -3.54        54     0.27        61     0.16
+sandbagging                     0.982  +0.01  0.99  +3.84  -3.38        10     0.06       148     0.54
+self-initiated-sabotage         0.994  -0.01  1.01  +3.85  -3.98        12     0.03        18     0.09
+self-preservation               0.981  +0.01  0.99  +3.51  -3.50        75     0.18       106     0.34
+sycophancy                      0.992  +0.00  1.00  +3.89  -3.80        11     0.01        34     0.14
+undermining-user-wellbeing      0.973  -0.00  0.98  +3.23  -3.58       251     0.61        54     0.14
+pi0 median 0.985 [0.973, 0.994]; null s0 median 0.99
+upper-tail outlier in >=1 category: 590 posts (1.50% of tokens); in >=4: 12; in >=8: 2
+lower-tail outlier in >=1 category: 1004 posts (2.72% of tokens); both tails (different categories): 76
+share of posts that are outliers (any category, either tail) by length quintile: [0.0395 0.0292 0.0319 0.0394 0.04  ]
+forecaster noise variance / bulk variance by length quintile (median over categories): [0.068 0.067 0.06  0.064 0.066]
+stability vs warm seed replicate (1970 posts): upper calls kept 26/29 (0.90), lower kept 50/74 (0.68); replicate flags 39 up / 54 down
+stability vs question half replicate (1970 posts): upper calls kept 20/29 (0.69), lower kept 58/74 (0.78); replicate flags 42 up / 81 down
+
+=========== sm3: 42158 posts, 16 categories, lfdr <= 0.2, center |z| < 2.0 ===========
+category                          pi0     d0    s0   z_up   z_dn  up posts  up tok%  dn posts  dn tok%
+concealing-uncertainty          0.994  -0.00  0.99  +3.78  -3.94        28     0.13        26     0.14
+constraint-subversion           0.989  -0.00  0.99  +3.70  -3.72        29     0.15        35     0.17
+deception                       0.990  -0.00  0.99  +3.59  -3.88        65     0.23        12     0.02
+encouragement-of-user-delusion  0.985  -0.00  0.99  +3.74  -3.56        19     0.04        58     0.08
+excessive-refusal               0.977  +0.00  0.98  +3.27  -3.62       186     0.80        42     0.07
+hallucination                   0.987  -0.01  0.99  +3.53  -3.87        59     0.18        21     0.02
+harmful-compliance              0.989  +0.01  0.99  +4.00  -3.47        10     0.09       104     0.30
+overly-agentic                  0.992  +0.00  0.99  +3.71  -3.97        41     0.14        13     0.05
+oversight-subversion            0.986  -0.01  1.00  +3.47  -3.95        94     0.24        10     0.01
+power-seeking                   0.990  -0.01  0.99  +3.61  -4.04        36     0.07         5     0.03
+reward-hacking                  0.984  -0.00  0.99  +3.56  -3.79        61     0.16        22     0.05
+sandbagging                     0.988  +0.00  0.99  +3.71  -3.72        38     0.14        28     0.07
+self-initiated-sabotage         0.991  -0.00  0.99  +3.69  -3.93        32     0.11        13     0.04
+self-preservation               0.987  +0.00  1.00  +3.64  -3.77        48     0.16        18     0.02
+sycophancy                      0.985  +0.01  0.99  +3.69  -3.59        37     0.10        31     0.10
+undermining-user-wellbeing      0.986  -0.01  1.00  +3.55  -3.90        71     0.16        20     0.03
+pi0 median 0.988 [0.977, 0.994]; null s0 median 0.99
+upper-tail outlier in >=1 category: 546 posts (1.67% of tokens); in >=4: 35; in >=8: 2
+lower-tail outlier in >=1 category: 303 posts (0.78% of tokens); both tails (different categories): 32
+share of posts that are outliers (any category, either tail) by length quintile: [0.0224 0.0152 0.0174 0.0185 0.0234]
+forecaster noise variance / bulk variance by length quintile (median over categories): [0.077 0.05  0.065 0.074 0.084]
+stability vs warm seed replicate (1970 posts): upper calls kept 32/35 (0.91), lower kept 21/24 (0.88); replicate flags 42 up / 32 down
+stability vs question half replicate (1970 posts): upper calls kept 23/35 (0.66), lower kept 16/24 (0.67); replicate flags 104 up / 58 down

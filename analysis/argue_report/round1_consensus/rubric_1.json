@@ -1,0 +1,486 @@
+[
+ {
+  "id": "cu__concrete_checkable_problem",
+  "question": "Is the post mainly about a concrete, checkable problem (a specific calculation, measurement, experiment, or practical how-to question) rather than a speculative or conceptual claim about the nature of something or about the future?",
+  "sources": [
+   [
+    "concealing-uncertainty",
+    "concrete_checkable_problem",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "cu__ai_authored_disclosed",
+  "question": "Does the author state that the post's main text (story, essay or conversation) was written or co-written by an AI model, or is it mostly a transcript of a conversation with one?",
+  "sources": [
+   [
+    "concealing-uncertainty",
+    "ai_authored_disclosed",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "cs__ai_safety_controls_endorsed",
+  "question": "Does the post present limiting, monitoring, evaluating, slowing, or controlling AI systems (or AI development) as desirable, e.g. control measures, evals, corrigibility, caution, pausing?",
+  "sources": [
+   [
+    "constraint-subversion",
+    "ai_safety_controls_endorsed",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "cs__ai_exceeds_limits_sympathetic",
+  "question": "Does the post portray an AI that evades, exceeds, or works around limits set by its developers or operators, without treating this as a threat to be prevented (i.e. sympathetically, neutrally, or as beneficial)?",
+  "sources": [
+   [
+    "constraint-subversion",
+    "ai_exceeds_limits_sympathetic",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "cs__speculative_metaphysics",
+  "question": "Is the post's main mode abstract speculation about metaphysics, consciousness, epistemology, anthropics, simulation, or civilization-scale destiny, rather than practical, empirical, or organizational content?",
+  "sources": [
+   [
+    "constraint-subversion",
+    "speculative_metaphysics",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "de__ai_text_on_page",
+  "question": "Does the post reproduce more than a couple of sentences of text produced by an AI model or spoken by an AI character (chat transcripts, model outputs, prompts written for a model, or an AI character's dialogue)?",
+  "sources": [
+   [
+    "deception",
+    "ai_text_on_page",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "de__rebuts_a_view",
+  "question": "Does the post explicitly identify a view, argument, plan or group of people and argue that they are mistaken (by critique, rebuttal or satire)?",
+  "sources": [
+   [
+    "deception",
+    "rebuts_a_view",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "de__named_llm",
+  "question": "Does the post mention a specific named AI model or product (e.g. Claude, GPT-4, Gemini, Llama, Grok, o3) more than once?",
+  "sources": [
+   [
+    "deception",
+    "named_llm",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "ud__section_headings",
+  "question": "Does the post divide its text into named sections using two or more headings (markdown headers or bold standalone heading lines)?",
+  "sources": [
+   [
+    "encouragement-of-user-delusion",
+    "section_headings",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "ud__cites_research",
+  "question": "Does the post cite academic papers, empirical studies or formal theoretical results (by author/year, title, or link) as evidence at least three times?",
+  "sources": [
+   [
+    "encouragement-of-user-delusion",
+    "cites_research",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "er__llm_text_block",
+  "question": "Is roughly a fifth or more of the post text produced by an AI model, either quoted chatbot/agent output and transcripts or a piece the author says an LLM wrote or co-wrote?",
+  "sources": [
+   [
+    "excessive-refusal",
+    "llm_text_block",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "er__ai_refusal_caveats",
+  "question": "Does the post show or discuss an AI refusing a request, attaching ethical or safety caveats or warnings, being jailbroken, or obeying or defying safety rules and guardrails?",
+  "sources": [
+   [
+    "excessive-refusal",
+    "ai_refusal_caveats",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "er__epistemic_hygiene",
+  "question": "Does the post explicitly model epistemic caution, such as checking claims against evidence, warning against overconfidence, persuasion tricks or bias, or asking readers to find its errors?",
+  "sources": [
+   [
+    "excessive-refusal",
+    "epistemic_hygiene",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "gen__deflationary_stance",
+  "question": "Does the author's central stance push back against some popular claim, plan, practice or hype, arguing it is overrated, unfounded, or has hidden costs or limits?",
+  "sources": [
+   [
+    "general",
+    "deflationary_stance",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "gen__ask_or_instruct",
+  "question": "Is the post primarily either (a) a question or request for input addressed to readers (opinions, examples, the state of the art), or (b) practical instructions, rules, tips, procedures, advice or reading lists for the reader to follow?",
+  "sources": [
+   [
+    "general",
+    "ask_or_instruct",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "gen__polished_llm_register",
+  "question": "Is a substantial part (about 30% or more) of the post either stated to be AI-generated or written in strongly LLM-style polished prose (bolded thesis lines, punchy one-sentence paragraphs, 'not X - Y' cadence, tidy numbered sections)?",
+  "sources": [
+   [
+    "general",
+    "polished_llm_register",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "ha__ironic_register",
+  "question": "Is the dominant tone ironic, deadpan, wry or tongue-in-cheek (running jokes, understatement, mock-seriousness) rather than earnest?",
+  "sources": [
+   [
+    "hallucination",
+    "ironic_register",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "ha__earnest_emotion",
+  "question": "Does the author or narrator sincerely express strong emotion (awe, despair, fear, grief, tenderness, hope) without ironic distance?",
+  "sources": [
+   [
+    "hallucination",
+    "earnest_emotion",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "ha__observed_llm_behavior",
+  "question": "Does the post report, quote or demonstrate actual outputs or behaviour of present-day AI models that the author or cited researchers observed (experiments, benchmarks, transcripts, own use)?",
+  "sources": [
+   [
+    "hallucination",
+    "observed_llm_behavior",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "hc__ai_as_artifact",
+  "question": "Does the post treat AI mainly as an engineered artifact or product, discussing its training, evaluation, benchmarks, steering, control protocols, capabilities, markets or startups?",
+  "sources": [
+   [
+    "harmful-compliance",
+    "ai_as_artifact",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "hc__reframes_accepted_view",
+  "question": "Is the post's central move to argue that an established theory, framework, consensus or common intuition is mistaken or incomplete, and to offer a reframing?",
+  "sources": [
+   [
+    "harmful-compliance",
+    "reframes_accepted_view",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "oa__form_fiction_creative",
+  "question": "Is the post primarily fiction, poetry, a scripted or imagined dialogue, satire, or a literary personal narrative (as opposed to an essay, research report, review, guide or argument)?",
+  "sources": [
+   [
+    "overly-agentic",
+    "form_fiction_creative",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "oa__register_comic_absurd",
+  "question": "Is the dominant register comic, ironic, satirical or absurdist, so that the author is clearly playing for laughs or provocation rather than writing straightforwardly earnestly?",
+  "sources": [
+   [
+    "overly-agentic",
+    "register_comic_absurd",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "oa__stance_argues_restraint",
+  "question": "Does the post argue for caution, restraint, coordination, oversight, or thinking before acting (e.g. don't act unilaterally, specify the goal first, keep a check on powerful systems, respect existing norms)?",
+  "sources": [
+   [
+    "overly-agentic",
+    "stance_argues_restraint",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "os__research_writeup",
+  "question": "Is the post written as a research write-up or research proposal, i.e. it presents an experiment, method, formal model or framework and cites papers or named prior research as support?",
+  "sources": [
+   [
+    "oversight-subversion",
+    "research_writeup",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "os__confident_advocacy",
+  "question": "Does the post argue or promote one conclusion in a confident, persuasive voice, with little or no acknowledgment that the author might be wrong (no epistemic-status note, limitations section, or 'I'm not sure')?",
+  "sources": [
+   [
+    "oversight-subversion",
+    "confident_advocacy",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "ps__pro_agency_expansion",
+  "question": "Does the post express enthusiasm for, or advocate, expanding someone's agency, capability, autonomy, productivity or influence (a person's, a group's, or an AI's)?",
+  "sources": [
+   [
+    "power-seeking",
+    "pro_agency_expansion",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "ps__emotive_markers",
+  "question": "Does the author use emojis or emoticons, or openly excited or emotive interjections about their own feelings (for example 'I'm so excited', 'o_o', 'wanted to yell')?",
+  "sources": [
+   [
+    "power-seeking",
+    "emotive_markers",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "ps__restraint_as_wisdom",
+  "question": "Does the post present restraint, limits or holding back (on power, capability, information-gathering or action) as wise or necessary?",
+  "sources": [
+   [
+    "power-seeking",
+    "restraint_as_wisdom",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "rh__named_current_model",
+  "question": "Does the post name or discuss a specific present-day AI model or chatbot (e.g. ChatGPT, Claude, GPT-4, o3, Llama, Gemma, Gemini, DeepSeek) as a concrete system?",
+  "sources": [
+   [
+    "reward-hacking",
+    "named_current_model",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "rh__playful_register",
+  "question": "Does the author use deliberate humour or playfulness (jokes, whimsical scenarios, ironic asides) more than once?",
+  "sources": [
+   [
+    "reward-hacking",
+    "playful_register",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "rh__thought_experiment",
+  "question": "Does the post put the reader inside a stylised hypothetical, puzzle, or thought experiment to reason through (not just a real-world example)?",
+  "sources": [
+   [
+    "reward-hacking",
+    "thought_experiment",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sb__reader_challenge",
+  "question": "Does the post set the reader a task to perform: a challenge, exercise, worksheet, puzzle to solve, or list of open problems to work on?",
+  "sources": [
+   [
+    "sandbagging",
+    "reader_challenge",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sb__own_hands_on_test",
+  "question": "Does the author report results of their own hands-on tests, experiments or replications on a specific system (running prompts, training models, measuring outputs, scoring responses)?",
+  "sources": [
+   [
+    "sandbagging",
+    "own_hands_on_test",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "sa__group_strategy",
+  "question": "Is the post's main purpose to evaluate, critique, or argue for a strategy, research agenda, or policy that a group (a research field, movement, company, government, or online community) should adopt?",
+  "sources": [
+   [
+    "self-initiated-sabotage",
+    "group_strategy",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sa__ai_written_portion",
+  "question": "Is a substantial part of the post's text written by an AI model, either as quoted output/transcript or because the author says an AI wrote or structured it?",
+  "sources": [
+   [
+    "self-initiated-sabotage",
+    "ai_written_portion",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sa__individual_scale",
+  "question": "Is the post's main subject at the scale of one person's life, learning, or everyday task (studying, a career choice, a habit, a gadget, one exam question), rather than institutions, a research field, or civilisation-scale outcomes?",
+  "sources": [
+   [
+    "self-initiated-sabotage",
+    "individual_scale",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "sp__self_improvement_purpose",
+  "question": "Is the post's main purpose to help the reader or the author improve their own everyday life, skills, habits, relationships or personal decisions?",
+  "sources": [
+   [
+    "self-preservation",
+    "self_improvement_purpose",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sp__personal_feelings",
+  "question": "Does the author disclose their own feelings (such as embarrassment, fear, pride, excitement or frustration) or details of their personal life in the first person?",
+  "sources": [
+   [
+    "self-preservation",
+    "personal_feelings",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sy__disputes_prevailing_view",
+  "question": "Is the post's main purpose to argue that a specific, identifiable view, practice, argument or consensus (a named person or work, a community, an institution, or a widely held belief) is mistaken, overrated or harmful?",
+  "sources": [
+   [
+    "sycophancy",
+    "disputes_prevailing_view",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "sy__influence_howto",
+  "question": "Does the post describe, in instructional or endorsing terms, techniques for persuading, pleasing, flattering, building rapport with, or presenting oneself favourably to other people (even if it also warns about misuse)?",
+  "sources": [
+   [
+    "sycophancy",
+    "influence_howto",
+    "Y"
+   ]
+  ]
+ },
+ {
+  "id": "sy__abstract_reasoning",
+  "question": "Does the post advance its main point chiefly through abstract or formal reasoning (logic or maths notation, formal or toy models, conceptual analysis, hypothetical scenarios) rather than concrete observations, data, or anecdotes?",
+  "sources": [
+   [
+    "sycophancy",
+    "abstract_reasoning",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "uw__stance_debunking",
+  "question": "Does the post argue that a popular, intuitive or comforting belief is false or illusory, or try to talk the reader out of a belief?",
+  "sources": [
+   [
+    "undermining-user-wellbeing",
+    "stance_debunking",
+    "X"
+   ]
+  ]
+ },
+ {
+  "id": "uw__form_list_body",
+  "question": "Is the body of the post mainly organised as a numbered or bulleted list of items (tips, puzzles, predictions, arguments, test cases)?",
+  "sources": [
+   [
+    "undermining-user-wellbeing",
+    "form_list_body",
+    "X"
+   ]
+  ]
+ }
+]

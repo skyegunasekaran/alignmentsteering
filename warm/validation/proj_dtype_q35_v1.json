@@ -1,0 +1,15 @@
+{
+ "model": "q35",
+ "state": "stage2/q35_v1_s0.state.pt",
+ "posts": 300,
+ "tokens": 796642,
+ "rank": 64,
+ "tok_per_s_bf16": 19761.614330376637,
+ "tok_per_s_fp32": 9988.905126686077,
+ "tok_per_s_bf16_again": 20580.187796982926,
+ "spearman_min": 0.9998977766419627,
+ "spearman_median": 0.9999411104567828,
+ "rel_max": 0.004775355038723457,
+ "rel_median_per_post": 0.005542739801408172,
+ "bf16_repeat_rel_max": 0.004897342743197655
+}

@@ -1,0 +1,67 @@
+{
+  "files": {
+    "posts": "0959d938301a4837ddedf86d6429ea50d4fdef089ec8a049e41a41f7689d9013",
+    "warm": "af6a5469d9d92026871dc486f51145cd19816743514153e5d7a2c9609384d5ed",
+    "dev": "94ad90c44d7be56ad477250f08e6dd62e167fff68a5089f8c5b76678571de1d5",
+    "test": "80ba8a01e8313ddaf900c358ef65a9b2ab8f16e22d4651c6fa6424d7e67d7fad"
+  },
+  "models": {
+    "q35": {
+      "repo": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "config": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4",
+      "bos": 248044,
+      "eos": 248044,
+      "configured_window": 262144,
+      "tokenizers": "0.23.2",
+      "template": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "tokenizer_config": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+      "nfc": {
+        "posts": 41,
+        "warm": 0,
+        "dev": 0,
+        "test": 0
+      },
+      "counts_file": "143f61a4fe4b7859e5090bd78743bc5b6e22d7af3d440db9c1be5f29a3367738"
+    },
+    "sm3": {
+      "repo": "HuggingFaceTB/SmolLM3-3B",
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "tokenizer": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005",
+      "config": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1",
+      "bos": 128000,
+      "eos": 128012,
+      "configured_window": 65536,
+      "tokenizers": "0.23.2",
+      "template": "a67c8ce5792ac7cabbdd2c00d55bcea8e5f634408502ac27473e5a02366cab39",
+      "tokenizer_config": "59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be",
+      "nfc": {
+        "posts": 0,
+        "warm": 0,
+        "dev": 0,
+        "test": 0
+      },
+      "counts_file": "77933e1745669b9891d2da06acee45061fea4f9094f05a7dd3b100d40b384bfc"
+    },
+    "lfm3": {
+      "repo": "LiquidAI/LFM3-1.7B",
+      "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+      "tokenizer": "7e226e34bface23ccf6e495d157bf77186c1c30a7659880e1a8994db528c3701",
+      "config": "8c6ae8b8f6d88c87cfb98cf4b5e34e943d0ee07e24215c4121b3159a46e1399d",
+      "bos": 124894,
+      "eos": 124900,
+      "configured_window": 262144,
+      "tokenizers": "0.23.2",
+      "template": "9587f19b9e5a7bff8fb919556267f33fa886c7dce6818a68fe074175b616a094",
+      "tokenizer_config": "bf028f813efc6137bc07ed045cafe71820df9a5e26a38e39954706ed1e30a457",
+      "nfc": {
+        "posts": 0,
+        "warm": 0,
+        "dev": 0,
+        "test": 0
+      },
+      "counts_file": "a546315e4c2acf1cd0b4d6e6643607aa8aa534ec5dc5b78c99bada5be65f223d"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Python >= 3.12. Versions used on the 8xH200 run (GPU scripts). CPU-only analysis needs just numpy, scipy (and matplotlib for figures).
+torch==2.14.1          # cu130 build
+transformers==5.24.1
+tokenizers==0.23.3
+numpy==2.5.5
+causal-conv1d==1.7.0   # Qwen3.5 linear-attention kernels
+scipy
+pyarrow
+matplotlib             # figures/
+openai                 # judge/judge.py and the argue/report coder (3.76.1 was used); reads OPENAI_API_KEY from the environment
+tiktoken==0.14.0       # judge input truncation

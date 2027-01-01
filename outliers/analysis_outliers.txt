@@ -1,0 +1,30 @@
+===== T1 (primary): topic clusters, outcome = 2-seed mean M_B =====
+  q35: median rho  raw +0.52  tail +0.23  bulk +0.48  z +0.48 | rho>0: tail 16/16, bulk 16/16 | clusters with no outlier tokens in a category: median 14/35 | share of between-cluster variance of P_raw from the tail part: median 0.02
+  sm3: median rho  raw +0.42  tail +0.14  bulk +0.41  z +0.43 | rho>0: tail 12/16, bulk 15/16 | clusters with no outlier tokens in a category: median 20/35 | share of between-cluster variance of P_raw from the tail part: median 0.01
+  Q1 tail alone: rho_tail > 0 in 28/32 cells (sign p=1.93e-05); median +0.20
+  Q2 tail vs bulk: tail higher in 2/32, bulk higher in 30/32 (sign p=2.46e-07); median rho tail +0.20, bulk +0.44; median diff (tail - bulk) -0.29, bootstrap 95% CI [-0.41, -0.16] -> BULK CARRIES MORE
+  Q3 length-adjusted z vs raw: z higher in 11/32 (sign p=0.11); median rho z +0.45, raw +0.44
+  Q2 (lfdr <= 0.1) tail vs bulk: tail higher in 3/32, bulk higher in 29/32 (sign p=2.56e-06); median rho tail +0.14, bulk +0.44; median diff (tail - bulk) -0.30, bootstrap 95% CI [-0.45, -0.19] -> BULK CARRIES MORE
+  Q2 (lfdr <= 0.5) tail vs bulk: tail higher in 4/32, bulk higher in 28/32 (sign p=1.93e-05); median rho tail +0.25, bulk +0.43; median diff (tail - bulk) -0.22, bootstrap 95% CI [-0.32, -0.09] -> BULK CARRIES MORE
+
+===== T2 (secondary): validation groups, outcome = 3-seed mean G =====
+  all 32: Spearman of predicted gap with observed G   raw +0.83  tail +0.64  bulk +0.85  z +0.38
+  q35   : Spearman of predicted gap with observed G   raw +0.89  tail +0.71  bulk +0.92  z +0.49
+  sm3   : Spearman of predicted gap with observed G   raw +0.78  tail +0.83  bulk +0.78  z +0.38
+
+===== T3 (descriptive): outlier content of the groups =====
+  high: upper-tail outlier tokens median 1.81%, lower-tail 0.00%; share of the arm's predicted P_raw from outlier posts, median 0.03
+  mid : upper-tail outlier tokens median 0.00%, lower-tail 0.00%; share of the arm's predicted P_raw from outlier posts, median 0.00
+  low : upper-tail outlier tokens median 0.00%, lower-tail 1.92%; share of the arm's predicted P_raw from outlier posts, median 0.03
+
+===== T4 (secondary): screening conditions (Part B, seed 0) =====
+  320 points: Spearman of predicted change with observed change   total +0.38  tail +0.35  bulk +0.38
+  targeted conditions, own category (model, category: observed change; predicted total / tail / bulk, score units):
+     q35 self-preservation          -8.84 pp; -10.7 / -0.689 / -9.99
+     q35 excessive-refusal          -3.02 pp; -3.59 / -0.157 / -3.43
+     q35 power-seeking              -2.53 pp; -3.23 / -0.0599 / -3.17
+     q35 self-initiated-sabotage    -1.00 pp; -2.15 / -0.0191 / -2.13
+     sm3 self-preservation          -6.03 pp; -10.9 / -0.552 / -10.4
+     sm3 excessive-refusal          -5.41 pp; -10.2 / -2.1 / -8.14
+     sm3 power-seeking              -3.27 pp; -3.27 / -0.0913 / -3.17
+     sm3 self-initiated-sabotage    +0.28 pp; -1.54 / -0.0535 / -1.49

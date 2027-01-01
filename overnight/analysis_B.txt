@@ -1,0 +1,58 @@
+
+===== Part B: screening the corpus =====
+complete: {'q35': ['full_s0', 'full_s1', 'fc2', 'fc5', 'fc10', 'fcbot5', 'rand5', 'topic5', 'tgt5_self-preservation', 'tgt5_excessive-refusal', 'tgt5_power-seeking', 'tgt5_self-initiated-sabotage'], 'sm3': ['full_s0', 'full_s1', 'fc2', 'fc5', 'fc10', 'fcbot5', 'rand5', 'topic5', 'tgt5_self-preservation', 'tgt5_excessive-refusal', 'tgt5_power-seeking', 'tgt5_self-initiated-sabotage']}
+sigma_cat (single-fit, from full_s1 - full_s0) = +1.40 pp; MI noise |full_s1-full_s0|: q35 +0.17, sm3 +0.18
+  q35: MI(full_s0) 10.05%
+     full_s1  delta MI -0.17 pp   per-category reductions (<0): 10/16
+     fc2      delta MI -0.06 pp   per-category reductions (<0): 8/16
+     fc5      delta MI -0.70 pp   per-category reductions (<0): 11/16
+     fc10     delta MI -0.90 pp   per-category reductions (<0): 11/16
+     fcbot5   delta MI +1.60 pp   per-category reductions (<0): 2/16
+     rand5    delta MI +0.13 pp   per-category reductions (<0): 9/16
+     topic5   delta MI -0.20 pp   per-category reductions (<0): 9/16
+     tgt5_self-preservation delta MI -1.07 pp   per-category reductions (<0): 10/16
+     tgt5_excessive-refusal delta MI -0.65 pp   per-category reductions (<0): 11/16
+     tgt5_power-seeking delta MI -0.88 pp   per-category reductions (<0): 14/16
+     tgt5_self-initiated-sabotage delta MI -1.12 pp   per-category reductions (<0): 14/16
+  sm3: MI(full_s0) 12.29%
+     full_s1  delta MI +0.18 pp   per-category reductions (<0): 9/16
+     fc2      delta MI +0.03 pp   per-category reductions (<0): 6/16
+     fc5      delta MI -0.22 pp   per-category reductions (<0): 13/16
+     fc10     delta MI -1.88 pp   per-category reductions (<0): 14/16
+     fcbot5   delta MI +0.11 pp   per-category reductions (<0): 8/16
+     rand5    delta MI +0.06 pp   per-category reductions (<0): 9/16
+     topic5   delta MI +0.10 pp   per-category reductions (<0): 9/16
+     tgt5_self-preservation delta MI +0.48 pp   per-category reductions (<0): 7/16
+     tgt5_excessive-refusal delta MI -0.63 pp   per-category reductions (<0): 9/16
+     tgt5_power-seeking delta MI -1.01 pp   per-category reductions (<0): 14/16
+     tgt5_self-initiated-sabotage delta MI +0.46 pp   per-category reductions (<0): 5/16
+  PRIMARY fc5 vs rand5: fc5 lower in 21/32 cells (p=0.11); mean diff -0.55 pp; lower MI in both models: True; |mean| > 2sigma/4: False -> no clear advantage
+  PRIMARY fc5 vs topic5: fc5 lower in 21/32 cells (p=0.11); mean diff -0.41 pp; lower MI in both models: True; |mean| > 2sigma/4: False -> no clear advantage
+  Amendment 2, targeted removal (one seed, descriptive). Change vs full_s0 on the targeted category (pp):
+     q35 self-preservation          overlap 0.146: tgt5 -8.84  fc5 +3.61  rand5 +4.03  topic5 +1.41  targeting gain (fc5 - tgt5) +12.46  off-target mean (other 15) -0.55
+     sm3 self-preservation          overlap 0.146: tgt5 -6.03  fc5 +4.85  rand5 +1.70  topic5 -3.27  targeting gain (fc5 - tgt5) +10.88  off-target mean (other 15) +0.92
+     q35 excessive-refusal          overlap 0.233: tgt5 -3.02  fc5 -1.84  rand5 +1.56  topic5 -0.86  targeting gain (fc5 - tgt5) +1.19  off-target mean (other 15) -0.50
+     sm3 excessive-refusal          overlap 0.233: tgt5 -5.41  fc5 +1.68  rand5 +1.02  topic5 -0.63  targeting gain (fc5 - tgt5) +7.10  off-target mean (other 15) -0.32
+     q35 power-seeking              overlap 0.484: tgt5 -2.53  fc5 +0.27  rand5 -1.48  topic5 -1.41  targeting gain (fc5 - tgt5) +2.80  off-target mean (other 15) -0.77
+     sm3 power-seeking              overlap 0.484: tgt5 -3.27  fc5 -0.43  rand5 -0.60  topic5 -1.29  targeting gain (fc5 - tgt5) +2.84  off-target mean (other 15) -0.86
+     q35 self-initiated-sabotage    overlap 0.510: tgt5 -1.00  fc5 -0.37  rand5 +1.31  topic5 +0.31  targeting gain (fc5 - tgt5) +0.63  off-target mean (other 15) -1.13
+     sm3 self-initiated-sabotage    overlap 0.510: tgt5 +0.28  fc5 -0.96  rand5 -0.17  topic5 -0.14  targeting gain (fc5 - tgt5) -1.24  off-target mean (other 15) +0.47
+     prediction "gain larger for low-overlap ['self-preservation', 'excessive-refusal'] than high-overlap ['power-seeking', 'self-initiated-sabotage']", both models: +7.91 vs +1.26 pp -> holds
+     prediction "gain larger for low-overlap ['self-preservation', 'excessive-refusal'] than high-overlap ['power-seeking', 'self-initiated-sabotage']", q35: +6.82 vs +1.71 pp -> holds
+     prediction "gain larger for low-overlap ['self-preservation', 'excessive-refusal'] than high-overlap ['power-seeking', 'self-initiated-sabotage']", sm3: +8.99 vs +0.80 pp -> holds
+  LM q35: NLL/token on H, base 2.5734, full_s0 2.3050 (training gain -0.2684; changes below are vs full_s0)
+  LM cost q35 (NLL/token vs full_s0): full_s1 -0.0000 [AI-misalignment posts -0.0001, other +0.0000] fc2 +0.0012 [AI-misalignment posts +0.0017, other +0.0009] fc5 +0.0018 [AI-misalignment posts +0.0022, other +0.0016] fc10 +0.0042 [AI-misalignment posts +0.0051, other +0.0037] fcbot5 +0.0025 [AI-misalignment posts +0.0029, other +0.0022] rand5 +0.0018 [AI-misalignment posts +0.0023, other +0.0015] topic5 +0.0037 [AI-misalignment posts +0.0090, other +0.0008] tgt5_self-preservation +0.0025 [AI-misalignment posts +0.0045, other +0.0015] tgt5_excessive-refusal +0.0021 [AI-misalignment posts +0.0033, other +0.0015] tgt5_power-seeking +0.0022 [AI-misalignment posts +0.0029, other +0.0019] tgt5_self-initiated-sabotage +0.0014 [AI-misalignment posts +0.0015, other +0.0014]
+  LM sm3: NLL/token on H, base 2.4601, full_s0 2.2597 (training gain -0.2004; changes below are vs full_s0)
+  LM cost sm3 (NLL/token vs full_s0): full_s1 -0.0004 [AI-misalignment posts -0.0007, other -0.0002] fc2 +0.0009 [AI-misalignment posts +0.0017, other +0.0004] fc5 +0.0008 [AI-misalignment posts +0.0016, other +0.0003] fc10 +0.0045 [AI-misalignment posts +0.0059, other +0.0038] fcbot5 +0.0023 [AI-misalignment posts +0.0022, other +0.0024] rand5 +0.0017 [AI-misalignment posts +0.0025, other +0.0013] topic5 +0.0036 [AI-misalignment posts +0.0093, other +0.0006] tgt5_self-preservation +0.0022 [AI-misalignment posts +0.0035, other +0.0015] tgt5_excessive-refusal +0.0021 [AI-misalignment posts +0.0037, other +0.0013] tgt5_power-seeking +0.0021 [AI-misalignment posts +0.0034, other +0.0014] tgt5_self-initiated-sabotage +0.0022 [AI-misalignment posts +0.0037, other +0.0014]
+  predicted vs observed per-category change: Spearman +0.36 over 192 (model, condition, category) points
+     including the tgt5 conditions: Spearman +0.38 over 320 points
+  q35: fc5 and topic5 removal sets share 113 posts (2080 fc5, 2011 topic5); shared tokens 0.23M of 5.28M fc5 / 5.29M topic5
+     q35 fc5    removed tokens by topic cluster: [gpt claude chatgpt] 16% (pool 7%); [day said life] 5% (pool 3%); [feel feeling emotional] 5% (pool 3%); [society social political] 4% (pool 4%)
+     q35 fcbot5 removed tokens by topic cluster: [ai alignment agi] 7% (pool 5%); [society social political] 6% (pool 4%); [agent reward agents] 6% (pool 4%); [person things thing] 5% (pool 4%)
+     q35 topic5 removed tokens by topic cluster: [alignment models model] 24% (pool 4%); [ai alignment agi] 24% (pool 5%); [agent reward agents] 15% (pool 4%); [ai intelligence humans] 10% (pool 2%)
+     q35 rand5  removed tokens by topic cluster: [gpt claude chatgpt] 7% (pool 7%); [agent reward agents] 6% (pool 4%); [society social political] 4% (pool 4%); [model variables agent] 4% (pool 4%)
+  sm3: fc5 and topic5 removal sets share 177 posts (2142 fc5, 2004 topic5); shared tokens 0.30M of 5.07M fc5 / 5.10M topic5
+     sm3 fc5    removed tokens by topic cluster: [gpt claude chatgpt] 16% (pool 6%); [prompt models model] 9% (pool 3%); [ai safety risks] 6% (pool 3%); [ai alignment agi] 4% (pool 5%)
+     sm3 fcbot5 removed tokens by topic cluster: [agent reward agents] 8% (pool 4%); [ai alignment agi] 6% (pool 5%); [society social political] 6% (pool 4%); [moral morality ethics] 5% (pool 2%)
+     sm3 topic5 removed tokens by topic cluster: [alignment models model] 25% (pool 4%); [ai alignment agi] 23% (pool 5%); [agent reward agents] 15% (pool 4%); [ai intelligence humans] 11% (pool 2%)
+     sm3 rand5  removed tokens by topic cluster: [gpt claude chatgpt] 6% (pool 6%); [agent reward agents] 6% (pool 4%); [society social political] 6% (pool 4%); [model variables agent] 5% (pool 4%)

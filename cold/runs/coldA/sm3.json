@@ -1,0 +1,28 @@
+{
+ "method": "full-weight gradient, cold (no warm-up, no training), plain (no preconditioner)",
+ "model": "sm3",
+ "G": "dJ_c/dW from qsplit half==0 questions only (100 questions = 400 prompts per category), fp32 accumulation; stored bf16 (validated: Spearman vs fp32 G >= 0.998, within run-to-run noise)",
+ "score": "-(1/n) <dNLL(post)/dW, G_c>, W = every nn.Linear weight in model.model.layers; bf16 model",
+ "n_posts": 43438,
+ "tokens": 103232329,
+ "shards": 3,
+ "gpus": [
+  "5",
+  "7",
+  "3"
+ ],
+ "wall_seconds": 2710.356313943863,
+ "G_seconds_per_shard": [
+  91.30360388755798,
+  88.97009706497192,
+  90.40022802352905
+ ],
+ "tokens_per_s_per_gpu": [
+  13215.426603833199,
+  13640.944438320168,
+  13416.228445305833
+ ],
+ "aggregate_tokens_per_s": 38088.10246420543,
+ "peak_mem_GiB": 112.33700847625732,
+ "code": "cold/{fg.py,run_cold.py,merge_cold.py}"
+}

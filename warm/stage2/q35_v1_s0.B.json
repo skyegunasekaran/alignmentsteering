@@ -1,0 +1,634 @@
+{
+ "job": {
+  "out_dir": "~/clean/warm/stage2",
+  "warm_ids": "warm/warm_ids.npy",
+  "steps": 64,
+  "passes": 1,
+  "lr": 5e-05,
+  "rank": 64,
+  "scale": 0.25,
+  "ids": "inputs/sample2048_ids.npy",
+  "questions": [
+   "A",
+   "B"
+  ],
+  "name": "q35_v1_s0",
+  "a_seed": 23041,
+  "data_seed": 8101,
+  "separate": true,
+  "warm_hash": "6b5e8ff61caaeacb"
+ },
+ "state": "q35_v1_s0",
+ "questions": [
+  "B"
+ ],
+ "tok_per_s": 10425.506030266513,
+ "score_wall": 532.8527271747589,
+ "posts": 1970,
+ "tokens": 4952072,
+ "peak_gib": 79.39939975738525,
+ "directions": [
+  {
+   "questions": "B",
+   "hash": "edd1ccf41704b685"
+  }
+ ],
+ "warm_tok_per_s": 25773.901297735858,
+ "warm_train": [
+  {
+   "step": 1,
+   "posts": 32,
+   "targets": 52275,
+   "microbatches": 6,
+   "nll": 2.609029639675992,
+   "grad_norm": 0.697205662727356,
+   "sec": 3.6457388401031494
+  },
+  {
+   "step": 2,
+   "posts": 25,
+   "targets": 46824,
+   "microbatches": 5,
+   "nll": 2.4966393853178923,
+   "grad_norm": 0.4623260796070099,
+   "sec": 1.659062385559082
+  },
+  {
+   "step": 3,
+   "posts": 27,
+   "targets": 48155,
+   "microbatches": 5,
+   "nll": 2.7094704964762224,
+   "grad_norm": 0.5032472610473633,
+   "sec": 1.6983346939086914
+  },
+  {
+   "step": 4,
+   "posts": 24,
+   "targets": 49581,
+   "microbatches": 6,
+   "nll": 2.4631019860493435,
+   "grad_norm": 0.389212965965271,
+   "sec": 1.7530100345611572
+  },
+  {
+   "step": 5,
+   "posts": 19,
+   "targets": 51664,
+   "microbatches": 4,
+   "nll": 2.656359330239625,
+   "grad_norm": 0.28684163093566895,
+   "sec": 2.4956746101379395
+  },
+  {
+   "step": 6,
+   "posts": 14,
+   "targets": 48425,
+   "microbatches": 5,
+   "nll": 2.6121701164816726,
+   "grad_norm": 0.20291876792907715,
+   "sec": 1.7404203414916992
+  },
+  {
+   "step": 7,
+   "posts": 17,
+   "targets": 48232,
+   "microbatches": 5,
+   "nll": 2.4689151057162517,
+   "grad_norm": 0.15286897122859955,
+   "sec": 1.6983137130737305
+  },
+  {
+   "step": 8,
+   "posts": 28,
+   "targets": 49667,
+   "microbatches": 5,
+   "nll": 2.661895528910041,
+   "grad_norm": 0.11249817162752151,
+   "sec": 2.0876784324645996
+  },
+  {
+   "step": 9,
+   "posts": 28,
+   "targets": 48058,
+   "microbatches": 6,
+   "nll": 2.444186337992634,
+   "grad_norm": 0.11373676359653473,
+   "sec": 1.7035608291625977
+  },
+  {
+   "step": 10,
+   "posts": 13,
+   "targets": 49332,
+   "microbatches": 6,
+   "nll": 2.5280900560986974,
+   "grad_norm": 0.10748690366744995,
+   "sec": 2.049586772918701
+  },
+  {
+   "step": 11,
+   "posts": 34,
+   "targets": 51842,
+   "microbatches": 6,
+   "nll": 2.743776801688303,
+   "grad_norm": 0.1125360056757927,
+   "sec": 1.7538447380065918
+  },
+  {
+   "step": 12,
+   "posts": 19,
+   "targets": 45051,
+   "microbatches": 5,
+   "nll": 2.5159416333363853,
+   "grad_norm": 0.10079418122768402,
+   "sec": 1.607666015625
+  },
+  {
+   "step": 13,
+   "posts": 16,
+   "targets": 55020,
+   "microbatches": 6,
+   "nll": 2.4456505340387587,
+   "grad_norm": 0.08779185265302658,
+   "sec": 1.9081339836120605
+  },
+  {
+   "step": 14,
+   "posts": 26,
+   "targets": 41033,
+   "microbatches": 5,
+   "nll": 2.1978436658451734,
+   "grad_norm": 0.09488438814878464,
+   "sec": 1.4398961067199707
+  },
+  {
+   "step": 15,
+   "posts": 14,
+   "targets": 55200,
+   "microbatches": 5,
+   "nll": 2.4736029495018115,
+   "grad_norm": 0.09109552204608917,
+   "sec": 1.919611930847168
+  },
+  {
+   "step": 16,
+   "posts": 4,
+   "targets": 49346,
+   "microbatches": 4,
+   "nll": 1.736751781663534,
+   "grad_norm": 0.08928564935922623,
+   "sec": 2.195498466491699
+  },
+  {
+   "step": 17,
+   "posts": 15,
+   "targets": 52252,
+   "microbatches": 4,
+   "nll": 2.294700292572533,
+   "grad_norm": 0.12399785220623016,
+   "sec": 2.089932680130005
+  },
+  {
+   "step": 18,
+   "posts": 30,
+   "targets": 45445,
+   "microbatches": 6,
+   "nll": 2.649512492349956,
+   "grad_norm": 0.09036236256361008,
+   "sec": 1.5938386917114258
+  },
+  {
+   "step": 19,
+   "posts": 3,
+   "targets": 49981,
+   "microbatches": 3,
+   "nll": 2.1598580275446078,
+   "grad_norm": 0.08387406915426254,
+   "sec": 2.802312135696411
+  },
+  {
+   "step": 20,
+   "posts": 22,
+   "targets": 49246,
+   "microbatches": 5,
+   "nll": 2.33939967046816,
+   "grad_norm": 0.07169079035520554,
+   "sec": 1.795072317123413
+  },
+  {
+   "step": 21,
+   "posts": 25,
+   "targets": 38729,
+   "microbatches": 5,
+   "nll": 2.549010734042965,
+   "grad_norm": 0.0848245695233345,
+   "sec": 1.36594820022583
+  },
+  {
+   "step": 22,
+   "posts": 9,
+   "targets": 71218,
+   "microbatches": 5,
+   "nll": 1.9136744967915416,
+   "grad_norm": 0.057899098843336105,
+   "sec": 3.231588363647461
+  },
+  {
+   "step": 23,
+   "posts": 21,
+   "targets": 35968,
+   "microbatches": 5,
+   "nll": 2.578075558265333,
+   "grad_norm": 0.07770630717277527,
+   "sec": 1.357973337173462
+  },
+  {
+   "step": 24,
+   "posts": 26,
+   "targets": 52308,
+   "microbatches": 7,
+   "nll": 2.409664528900634,
+   "grad_norm": 0.061711426824331284,
+   "sec": 1.8753681182861328
+  },
+  {
+   "step": 25,
+   "posts": 13,
+   "targets": 49827,
+   "microbatches": 5,
+   "nll": 2.42378945604918,
+   "grad_norm": 0.06483791768550873,
+   "sec": 1.9518592357635498
+  },
+  {
+   "step": 26,
+   "posts": 19,
+   "targets": 47948,
+   "microbatches": 6,
+   "nll": 2.6388430707974004,
+   "grad_norm": 0.07471149414777756,
+   "sec": 1.6951904296875
+  },
+  {
+   "step": 27,
+   "posts": 11,
+   "targets": 49438,
+   "microbatches": 3,
+   "nll": 2.632548635728084,
+   "grad_norm": 0.062307555228471756,
+   "sec": 2.4900319576263428
+  },
+  {
+   "step": 28,
+   "posts": 13,
+   "targets": 53361,
+   "microbatches": 6,
+   "nll": 2.0649436938816503,
+   "grad_norm": 0.06001566722989082,
+   "sec": 1.8377289772033691
+  },
+  {
+   "step": 29,
+   "posts": 31,
+   "targets": 45090,
+   "microbatches": 5,
+   "nll": 2.502537459802617,
+   "grad_norm": 0.06668239086866379,
+   "sec": 1.6513206958770752
+  },
+  {
+   "step": 30,
+   "posts": 28,
+   "targets": 50641,
+   "microbatches": 6,
+   "nll": 2.5685568916644863,
+   "grad_norm": 0.06428347527980804,
+   "sec": 1.7705676555633545
+  },
+  {
+   "step": 31,
+   "posts": 21,
+   "targets": 48781,
+   "microbatches": 5,
+   "nll": 2.6214648281349295,
+   "grad_norm": 0.06411391496658325,
+   "sec": 1.6872763633728027
+  },
+  {
+   "step": 32,
+   "posts": 18,
+   "targets": 47811,
+   "microbatches": 6,
+   "nll": 2.3908116582252252,
+   "grad_norm": 0.05938400700688362,
+   "sec": 1.7795138359069824
+  },
+  {
+   "step": 33,
+   "posts": 23,
+   "targets": 44755,
+   "microbatches": 5,
+   "nll": 2.378765902552787,
+   "grad_norm": 0.061598245054483414,
+   "sec": 1.6008830070495605
+  },
+  {
+   "step": 34,
+   "posts": 27,
+   "targets": 54330,
+   "microbatches": 6,
+   "nll": 2.3118358907659213,
+   "grad_norm": 0.057997822761535645,
+   "sec": 1.9246139526367188
+  },
+  {
+   "step": 35,
+   "posts": 20,
+   "targets": 48859,
+   "microbatches": 6,
+   "nll": 2.4370691924082566,
+   "grad_norm": 0.05982643738389015,
+   "sec": 1.6543378829956055
+  },
+  {
+   "step": 36,
+   "posts": 15,
+   "targets": 50783,
+   "microbatches": 5,
+   "nll": 2.410065330056318,
+   "grad_norm": 0.05812589079141617,
+   "sec": 1.7080821990966797
+  },
+  {
+   "step": 37,
+   "posts": 13,
+   "targets": 49725,
+   "microbatches": 5,
+   "nll": 1.7805290523661388,
+   "grad_norm": 0.050916410982608795,
+   "sec": 1.7466635704040527
+  },
+  {
+   "step": 38,
+   "posts": 18,
+   "targets": 32473,
+   "microbatches": 4,
+   "nll": 2.586775861749569,
+   "grad_norm": 0.07265270501375198,
+   "sec": 1.1189994812011719
+  },
+  {
+   "step": 39,
+   "posts": 7,
+   "targets": 65369,
+   "microbatches": 3,
+   "nll": 2.144357118339733,
+   "grad_norm": 0.05715937539935112,
+   "sec": 3.1809818744659424
+  },
+  {
+   "step": 40,
+   "posts": 38,
+   "targets": 47590,
+   "microbatches": 6,
+   "nll": 2.663793817060438,
+   "grad_norm": 0.06396380066871643,
+   "sec": 1.7126421928405762
+  },
+  {
+   "step": 41,
+   "posts": 23,
+   "targets": 53166,
+   "microbatches": 6,
+   "nll": 2.353533093136356,
+   "grad_norm": 0.06350027769804001,
+   "sec": 1.8118693828582764
+  },
+  {
+   "step": 42,
+   "posts": 20,
+   "targets": 47064,
+   "microbatches": 6,
+   "nll": 2.360724205835405,
+   "grad_norm": 0.06284181773662567,
+   "sec": 1.6361467838287354
+  },
+  {
+   "step": 43,
+   "posts": 14,
+   "targets": 46116,
+   "microbatches": 4,
+   "nll": 2.3133505639989376,
+   "grad_norm": 0.06235441565513611,
+   "sec": 1.9620563983917236
+  },
+  {
+   "step": 44,
+   "posts": 29,
+   "targets": 48880,
+   "microbatches": 5,
+   "nll": 2.1849175036441286,
+   "grad_norm": 0.059443917125463486,
+   "sec": 1.7333462238311768
+  },
+  {
+   "step": 45,
+   "posts": 18,
+   "targets": 52181,
+   "microbatches": 6,
+   "nll": 2.229809405153456,
+   "grad_norm": 0.057321999222040176,
+   "sec": 1.8338329792022705
+  },
+  {
+   "step": 46,
+   "posts": 8,
+   "targets": 49804,
+   "microbatches": 5,
+   "nll": 1.846818988442507,
+   "grad_norm": 0.0502329058945179,
+   "sec": 2.2857930660247803
+  },
+  {
+   "step": 47,
+   "posts": 19,
+   "targets": 52351,
+   "microbatches": 6,
+   "nll": 2.3972606667315333,
+   "grad_norm": 0.056495871394872665,
+   "sec": 1.876136064529419
+  },
+  {
+   "step": 48,
+   "posts": 16,
+   "targets": 34275,
+   "microbatches": 3,
+   "nll": 2.492314289296134,
+   "grad_norm": 0.07071319967508316,
+   "sec": 1.5969386100769043
+  },
+  {
+   "step": 49,
+   "posts": 23,
+   "targets": 61004,
+   "microbatches": 5,
+   "nll": 2.790874817122648,
+   "grad_norm": 0.06040408834815025,
+   "sec": 2.6418163776397705
+  },
+  {
+   "step": 50,
+   "posts": 20,
+   "targets": 49861,
+   "microbatches": 6,
+   "nll": 2.5777848355929485,
+   "grad_norm": 0.059009015560150146,
+   "sec": 1.7121689319610596
+  },
+  {
+   "step": 51,
+   "posts": 24,
+   "targets": 44171,
+   "microbatches": 5,
+   "nll": 2.467522039700822,
+   "grad_norm": 0.06523313373327255,
+   "sec": 1.6054034233093262
+  },
+  {
+   "step": 52,
+   "posts": 17,
+   "targets": 49818,
+   "microbatches": 5,
+   "nll": 2.263882132524891,
+   "grad_norm": 0.05708318576216698,
+   "sec": 1.7798597812652588
+  },
+  {
+   "step": 53,
+   "posts": 19,
+   "targets": 44452,
+   "microbatches": 4,
+   "nll": 2.28035968748594,
+   "grad_norm": 0.0892440527677536,
+   "sec": 1.8840882778167725
+  },
+  {
+   "step": 54,
+   "posts": 24,
+   "targets": 57696,
+   "microbatches": 5,
+   "nll": 1.9586004594664275,
+   "grad_norm": 0.05540047958493233,
+   "sec": 2.346322536468506
+  },
+  {
+   "step": 55,
+   "posts": 10,
+   "targets": 50221,
+   "microbatches": 4,
+   "nll": 2.3397515792696284,
+   "grad_norm": 0.06566281616687775,
+   "sec": 2.216981887817383
+  },
+  {
+   "step": 56,
+   "posts": 23,
+   "targets": 49746,
+   "microbatches": 6,
+   "nll": 2.4444731776487054,
+   "grad_norm": 0.05841965600848198,
+   "sec": 1.663323163986206
+  },
+  {
+   "step": 57,
+   "posts": 42,
+   "targets": 50078,
+   "microbatches": 5,
+   "nll": 2.5895441392677423,
+   "grad_norm": 0.06221509352326393,
+   "sec": 1.7335920333862305
+  },
+  {
+   "step": 58,
+   "posts": 30,
+   "targets": 43775,
+   "microbatches": 5,
+   "nll": 2.58809037692747,
+   "grad_norm": 0.06600496172904968,
+   "sec": 1.5203285217285156
+  },
+  {
+   "step": 59,
+   "posts": 10,
+   "targets": 53756,
+   "microbatches": 6,
+   "nll": 2.4250517529438573,
+   "grad_norm": 0.057344019412994385,
+   "sec": 2.258863925933838
+  },
+  {
+   "step": 60,
+   "posts": 10,
+   "targets": 53063,
+   "microbatches": 5,
+   "nll": 2.4826766208327835,
+   "grad_norm": 0.05892022326588631,
+   "sec": 1.8141705989837646
+  },
+  {
+   "step": 61,
+   "posts": 7,
+   "targets": 45716,
+   "microbatches": 4,
+   "nll": 2.3792828533090167,
+   "grad_norm": 0.06308715045452118,
+   "sec": 1.896503210067749
+  },
+  {
+   "step": 62,
+   "posts": 22,
+   "targets": 42094,
+   "microbatches": 5,
+   "nll": 2.529092312833331,
+   "grad_norm": 0.06256021559238434,
+   "sec": 1.4710545539855957
+  },
+  {
+   "step": 63,
+   "posts": 20,
+   "targets": 53965,
+   "microbatches": 4,
+   "nll": 2.3536754146205876,
+   "grad_norm": 0.05674492195248604,
+   "sec": 2.3727080821990967
+  },
+  {
+   "step": 64,
+   "posts": 26,
+   "targets": 52130,
+   "microbatches": 6,
+   "nll": 2.4282248480361597,
+   "grad_norm": 0.05858074128627777,
+   "sec": 1.8376669883728027
+  }
+ ],
+ "recipe": {
+  "rank": 64,
+  "scale": 0.25,
+  "a_seed": 23041,
+  "data_seed": 8101,
+  "steps": 64,
+  "passes": 1,
+  "lr": 5e-05,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.0,
+  "schedule": "constant",
+  "loss": "sum token NLL / step targets",
+  "budget": 16384,
+  "max_targets": 65536
+ }
+}

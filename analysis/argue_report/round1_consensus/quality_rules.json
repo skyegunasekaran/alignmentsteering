@@ -1,0 +1,1 @@
+{"rules": ["short (<500 own words)", "meetup / event notice", "announcement, roundup or thread (title)", "embedded tweets (>=3)", "image-heavy (>=1 image per 150 own words)", "link-dense (>=1 URL per 40 own words)", "quote-heavy (>=35% of text in blockquotes)"]}
